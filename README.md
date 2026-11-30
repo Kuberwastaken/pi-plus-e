@@ -84,3 +84,10 @@ cd scripts && python3 gen_lean.py 20 40 60 100 200 500 && mv PiPlusE.lean ../PiP
 ```
 
 Credits: Kuber Mehta, with Claude (Anthropic), 30 Nov 2026.
+
+
+## Rounds 6-7 (Dec 2026)
+
+* `Round6/` — calibration: the trivial baseline is exponent +1; Padé-at-a-point constructions reach at most ~D against a need of D+n.
+* `Round7/LeadCoeff.lean` — leading-coefficient criterion (Lean, standard axioms): if π+e = a/b then b divides the top coefficient of every integer polynomial W with |W(π+e)|·b^deg < 1. Nonvanishing reduces to the top coefficient; the missing ingredient is an explicit small family.
+* `Round7/NOTES.md` — literature sweep (searched 2026-12-01), pattern hunt on best forms (nothing found), lattice reformulation.
