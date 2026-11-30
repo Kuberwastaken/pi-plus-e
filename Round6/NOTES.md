@@ -38,3 +38,6 @@ automatically just as small at -e and e-pi (the other points where the two expon
 Such W may exist, but one W proves nothing: under the hypothesis it is a multiple of bT - a.
 Two coprime ones are needed, and the construction has no operation (derivative, shift) that maps
 explained-small W to explained-small W.
+
+
+> ERRATUM (Round 8): §2 "trivial baseline +1" is wrong for d ≥ 2 and the "needed" bars are understated. See Round8/ERRATA.md.

@@ -48,3 +48,6 @@ For ∫ e^f ω on a chain made of a segment (boundary terms give e) and a loop (
 loop contributes nothing; if ω has a residue the segment contributes Ei / erf-type constants. So a + b e + c π only
 arises as a direct sum of two unrelated integrals. Every 2024-26 linear-independence proof found above uses a single
 non-split object.
+
+
+> ERRATUM (Round 8): §2 misstates the direction of Dirichlet's bound and §5's stated reason is not an obstruction. See Round8/ERRATA.md.

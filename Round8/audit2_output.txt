@@ -1,0 +1,3 @@
+m in [2,3000] with frac(m! pi) in W_m: []  (expected for random: sum 1/(m(m+1)) ~ 0.5)
+m*(1-frac(m! pi)) for m=2990..3000 (H forces -> 1): [1954.9, 1711.6, 507.3, 1369.3, 2355.2, 109.6, 1985.3, 2946.3, 953.9, 664.4, 1745.5]
+n<=3000 with factorial digit c_n(pi)=n-2: 5 (random expectation ~ ln(M) = 8.0); last few: [2, 53, 85, 128, 2519]
