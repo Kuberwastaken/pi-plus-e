@@ -7,11 +7,14 @@ None of it proves that π + e is irrational, which is open.
 * `farey_bound`: a rational strictly between two Farey neighbours p₁/q₁, p₂/q₂ has denominator
   ≥ q₁ + q₂.
 * `den_ge_*`: if π + e = p/q with q > 0 then q exceeds a stated bound. This is the climbing ladder:
-  every extra certified digit of π and e raises the bound, but no finite precision reaches ∞.
+  every extra certified digit of π and e raises the bound, but no finite-precision numerical certificate can prove irrationality.
 * `irrational_of_dominance`: a reduction theorem. If one integer sequence qₙ makes qₙ·x and qₙ·y
   converge to integers, and the two errors fail to cancel infinitely often, then x + y is
   irrational. For x = π, y = e that single sequence is exactly what nobody knows how to construct.
-* `irrational_pi_add_e_of_factorial`: second reduction. π + e is irrational as soon as, for every
+* `irrational_pi_add_e_of_simultaneous`: if qₙπ and qₙe both tend to integers and every b ≥ 2 fails to
+  divide qₙ infinitely often, then π + e is irrational.
+* `irrational_pi_add_e_of_factorial`: formalised easy direction of the factorial/Cantor criterion
+  (full equivalences: Yu, arXiv:2606.17303). π + e is irrational as soon as, for every
   b > 0, the numbers b·m!·π stay a fixed distance from the integers infinitely often.
 * `irrational_pi_add_e_or_pi_sub_e`: at least one of π + e and π − e is irrational.
 -/
@@ -75,13 +78,64 @@ theorem irrational_of_dominance (x y : ℝ) (q P R : ℕ → ℤ)
   · exact absurd h hden.ne'
   · exact h
 
-/-- The open problem, isolated: a single sequence of this shape proves π + e irrational. -/
+/-- Specialisation to π and e. Note: `hne` is equivalent to `qₙ(π+e) ∉ ℤ` infinitely often, so this is a
+restatement of irrationality, not a reduction; see `irrational_pi_add_e_of_simultaneous` for a cleaner form. -/
 theorem irrational_pi_add_e_of_dominance (q P R : ℕ → ℤ)
     (hπ : Tendsto (fun n => (q n : ℝ) * π - P n) atTop (𝓝 0))
     (he : Tendsto (fun n => (q n : ℝ) * rexp 1 - R n) atTop (𝓝 0))
     (hne : ∃ᶠ n in atTop, ((q n : ℝ) * π - P n) + ((q n : ℝ) * rexp 1 - R n) ≠ 0) :
     Irrational (π + rexp 1) :=
   irrational_of_dominance π (rexp 1) q P R hπ he hne
+
+/-- Simultaneous-approximation criterion (contributed by an independent reviewer): the hypotheses
+mention π and e only separately, plus a divisibility condition on `q`. Unlike
+`irrational_pi_add_e_of_dominance`, nothing here presupposes anything about π + e. -/
+theorem irrational_pi_add_e_of_simultaneous (q P R : ℕ → ℤ)
+    (hπ : Tendsto (fun n => (q n : ℝ) * π - P n) atTop (𝓝 0))
+    (he : Tendsto (fun n => (q n : ℝ) * rexp 1 - R n) atTop (𝓝 0))
+    (hdiv : ∀ b : ℕ, 2 ≤ b → ∃ᶠ n in atTop, ¬ (b : ℤ) ∣ q n) :
+    Irrational (π + rexp 1) := by
+  rintro ⟨r, hr⟩
+  have hden : (0 : ℝ) < r.den := by exact_mod_cast r.pos
+  have hxy : (r.den : ℝ) * (π + rexp 1) = r.num := by
+    rw [← hr, Rat.cast_def]; field_simp
+  -- den ≥ 2 since 5 < π + e < 6
+  have h2 : 2 ≤ r.den := by
+    by_contra hlt
+    have h1 : r.den = 1 := by have := r.pos; omega
+    rw [h1] at hxy
+    have a1 := Real.pi_gt_three
+    have a2 := Real.pi_lt_d2
+    have a3 := Real.exp_one_gt_d9
+    have a4 := Real.exp_one_lt_d9
+    have lo : ((5 : ℤ) : ℝ) < (r.num : ℝ) := by push_cast; rw [← hxy]; norm_num; linarith
+    have hi : (r.num : ℝ) < ((6 : ℤ) : ℝ) := by push_cast; rw [← hxy]; norm_num; linarith
+    have lo' : 5 < r.num := by exact_mod_cast lo
+    have hi' : r.num < 6 := by exact_mod_cast hi
+    omega
+  have hint : ∀ n, (r.den : ℝ) * (((q n : ℝ) * π - P n) + ((q n : ℝ) * rexp 1 - R n)) =
+      ((q n * r.num - r.den * (P n + R n) : ℤ) : ℝ) := by
+    intro n; push_cast; linear_combination (q n : ℝ) * hxy
+  have hlim : Tendsto (fun n => (r.den : ℝ) * (((q n : ℝ) * π - P n) + ((q n : ℝ) * rexp 1 - R n)))
+      atTop (𝓝 0) := by simpa using (hπ.add he).const_mul (r.den : ℝ)
+  have hev : ∀ᶠ n in atTop,
+      |(r.den : ℝ) * (((q n : ℝ) * π - P n) + ((q n : ℝ) * rexp 1 - R n))| < 1 := by
+    have := (Metric.tendsto_nhds.mp hlim) 1 one_pos
+    filter_upwards [this] with n hn
+    simpa [Real.dist_eq] using hn
+  obtain ⟨n, hn1, hn2⟩ := ((hdiv r.den h2).and_eventually hev).exists
+  rw [hint n] at hn2
+  have hz : (q n * r.num - r.den * (P n + R n) : ℤ) = 0 := by
+    have : |(q n * r.num - r.den * (P n + R n) : ℤ)| < 1 := by exact_mod_cast hn2
+    have := abs_lt.mp this
+    omega
+  apply hn1
+  have hdvd : (r.den : ℤ) ∣ q n * r.num := ⟨P n + R n, by linarith⟩
+  have hcop : IsCoprime (r.den : ℤ) r.num := by
+    rw [Int.isCoprime_iff_gcd_eq_one]
+    have := r.reduced
+    simpa [Int.gcd, Nat.coprime_comm, Nat.Coprime] using this
+  exact hcop.dvd_of_dvd_mul_right hdvd
 
 /-- `m! · e` is within `(m+2)/(m+1)²` of an integer (e's factorial structure). -/
 theorem factorial_mul_exp_one_near_int (m : ℕ) :

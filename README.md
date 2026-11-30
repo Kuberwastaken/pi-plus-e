@@ -16,9 +16,10 @@ Everything in `PiPlusE/Basic.lean` compiles against Lean 4.33.1 and Mathlib `0df
 |---|---|
 | `den_ge_d20` … `den_ge_d500` | If π + e = p/q with q > 0, then q ≥ N, where N has 10 / 21 / 31 / 51 / 101 / 251 digits at 20 / 40 / 60 / 100 / 200 / 500 certified digits of π and e |
 | `farey_bound` | A rational strictly between Farey neighbours p₁/q₁ < p₂/q₂ has denominator ≥ q₁ + q₂ |
-| `irrational_of_dominance` | If one integer sequence qₙ makes qₙx and qₙy tend to integers, and the two errors fail to cancel infinitely often, then x + y is irrational |
+| `irrational_pi_add_e_of_simultaneous` | If qₙπ and qₙe both tend to integers and every b ≥ 2 fails to divide qₙ infinitely often, then π + e is irrational (contributed by the independent review) |
+| `irrational_of_dominance` | If qₙx and qₙy tend to integers and the errors fail to cancel infinitely often, then x + y is irrational. This restates irrationality (non-cancellation ⇔ qₙ(x+y) ∉ ℤ) rather than reducing it |
 | `factorial_mul_exp_one_near_int` | m!·e lies within (m+2)/(m+1)² of an integer |
-| `irrational_pi_add_e_of_factorial` | If, for every b > 0, the numbers b·m!·π stay ε away from the integers infinitely often, then π + e is irrational |
+| `irrational_pi_add_e_of_factorial` | If, for every b > 0, the numbers b·m!·π stay ε away from the integers infinitely often, then π + e is irrational. This is the formalised easy direction of the factorial/Cantor criterion; Yu (arXiv:2606.17303) proves full equivalences |
 | `irrational_pi_add_e_or_pi_sub_e` | At least one of π + e and π − e is irrational |
 
 ### How the denominator ladder works
@@ -28,35 +29,35 @@ Everything in `PiPlusE/Basic.lean` compiles against Lean 4.33.1 and Mathlib `0df
 - **Farey bracket.** `scripts/farey.py` finds the deepest Farey pair around the certified interval for π + e, and Lean checks the bracket.
 - **One workaround.** Mathlib's `norm_num` refuses powers with exponents above 256. The 200- and 500-digit rungs therefore split 2⁸³⁷ and similar powers into products before evaluating.
 
-Each extra digit raises the bound, but no finite precision can reach irrationality. That is the hard limit of this kind of search: an irrationality proof has no finite certificate.
+More digits never lower the bound, but no finite-precision numerical certificate can prove irrationality. The value of the ladder is formal certification, not a record: the trillions of known digits of π and e give far larger bounds informally by the same Farey argument.
 
 ## Why it isn't finished: the barrier
 
-Suppose π + e = s, a rational. Then π = s − e. Any proof must therefore use a property that π has and s − e lacks.
+Suppose π + e = s, a rational. Then π = s − e. A proof needs a property of π that contradicts this.
 
-**Everything currently proved about π also holds for s − e:**
+**Transported to s − e, every proved property of π becomes a statement about e that is either known or open and expected true.** None of them gives a contradiction:
 
-- irrationality and transcendence (Lindemann);
-- the irrationality measure μ(π) ≤ 7.1 (s − e has μ = 2);
-- Mahler-type transcendence measures (e's are stronger);
-- Nesterenko's algebraic independence of π and e^π. Under the hypothesis this only yields "e and e^e are algebraically independent", which is believed true, so there is no contradiction (my derivation, not from the literature).
+- Irrationality, transcendence (Lindemann), and the irrationality measure μ(π) < 7.1033 (Zeilberger–Zudilin 2020; a 2026 preprint by Bai claims 7.1019) all hold for s − e, which has μ = 2.
+- Nesterenko (π, e^π, Γ(1/4) algebraically independent) becomes "e and e^e are algebraically independent". So rationality of π + e would imply that e^e is transcendental, itself a famous open problem. This is a folklore one-line argument.
+- Baker (e.g. π/log 2 and π + log α transcendental) and e^{iπ} = −1 transport to statements about e, log 2 and e^{ie} that are open.
 
-**Generic arguments cannot work either.** Pigeonhole and Dirichlet apply to s − e just as well as to π. The dominance criterion is in fact an equivalence: non-cancelling sequences exist exactly when π + e is irrational.
+**Generic arguments cannot work.** Pigeonhole and Dirichlet apply to s − e just as well as to π.
 
 **What rationality would force on π:**
 
-1. **Factorial behaviour.** b·m!·π would approach the integers like b/m, mirroring m!·e (`irrational_pi_add_e_of_factorial`).
-2. **A Hurwitzian continued fraction.** π would be a Möbius image of e, so it would have a quasi-periodic continued fraction with linearly growing partial quotients.
+1. **Factorial behaviour.** b·m!·π would approach the integers like b/m, mirroring m!·e.
+2. **A Hurwitzian continued fraction.** π would be a rational Möbius image of e, with quasi-periodic partial quotients of e-type, aₙ = O(n). The believed-true sufficient condition is that π's partial quotients satisfy aₙ > Cn infinitely often for every C. The margin is thin: a generic real only has aₙ > n log n infinitely often. Even "π has unbounded partial quotients" is open.
 
-Proving either of the following would therefore finish the problem:
-- π's partial quotients are bounded, or grow more slowly than e's pattern;
-- π has, infinitely often, approximations better than e-type ones.
+**Structural form of the obstruction.** Every classical proof about π goes through exp, with iπ as an argument, since e^{iπ} = −1. Separating π from e therefore means mixing an exp-value at an algebraic point (Lindemann–Weierstrass territory) with a logarithm of an algebraic number (Baker territory).
 
-Both are open. Even "π has unbounded partial quotients" is open.
+- **Schanuel.** Independence of π and e is the n = 2 instance of Schanuel's conjecture with x = (1, iπ).
+- **Fischler–Rivoal.** Equivalently, it follows from their conjecture E ∩ G = Q̄, which they describe as out of reach (arXiv:2301.13518). Since π is a G-value and G is a ring, π + e ∈ Q̄ would put e = s − π in E ∩ G.
+- **Neighbours are known.** π + log 2 (Baker), e + e^{√2} (Lindemann–Weierstrass) and π + e^π (Nesterenko) are all settled; π + e is exactly the mixed exp/log case.
+- **No crossed construction works.** No known Hermite–Padé or Apéry-type construction lives in both worlds, and crossed constructions fail to synchronise (Yu, arXiv:2606.17303).
 
-**Structural explanation.** e is a value of an E-function (exp), while π is a value of a G-function (arctan at 1). No known Hermite–Padé or Apéry-type construction mixes the two classes with controlled arithmetic, which is why crossed constructions fail to synchronise (compare arXiv:2606.17303).
+A proof therefore needs a new theorem: a genuinely mixed E/G approximation construction, or new Diophantine information about π. More precision or search won't supply it.
 
-A proof therefore needs a genuinely new theorem about π's Diophantine approximation, or a new mixed E/G-function construction. Adding precision or search time won't get there.
+An independent review (Claude Fable) ranked every candidate route at 1/10 or below. That included mixed linear forms, a Ramanujan-Machine-style search, factorial-base equidistribution, and contradictions from Nesterenko or Baker. The review's recommended next deliverable is a formalisation of Liouville's 1840 theorem that e is not a quadratic irrational. That would give the classical unconditional fact that π + e and π·e are not both rational.
 
 ## Build
 
