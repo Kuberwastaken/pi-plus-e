@@ -1,0 +1,46 @@
+== 1. is the positive exponent special to e AND pi?  (pi-only control)
+ n   eta[Pade at 1+i*pi: e and pi]   eta[Pade at i*pi: pi ONLY]
+ 10        +0.172                         +0.231
+ 20        +0.326                         +0.365
+ 40        +0.431                         +0.459
+ 80        +0.508                         +0.531
+
+== 2. trivial baseline: product of separate convergents (q1 e-p1)(q2 pi-p2), a form in 1,e,pi,e*pi
+ ~10-digit denominators: eta = +1.033   (needed for 1,e,pi,e*pi: > 2)
+ ~30-digit denominators: eta = +0.994   (needed for 1,e,pi,e*pi: > 2)
+ ~50-digit denominators: eta = +1.004   (needed for 1,e,pi,e*pi: > 2)
+
+== 3. ChatGPT's algebra
+ n=0  D_n N_{n+1} - D_{n+1} N_n = 2*z
+ n=1  D_n N_{n+1} - D_{n+1} N_n = -2*z**3
+ n=2  D_n N_{n+1} - D_{n+1} N_n = 2*z**5
+ n=3  D_n N_{n+1} - D_{n+1} N_n = -2*z**7
+ n=4  D_n N_{n+1} - D_{n+1} N_n = 2*z**9
+ Groebner basis of (Re P_1, Im P_1, Re P_2, Im P_2): [1]
+
+== 4. Neon's basis: Hermite type-I forms for (1,e^z,...,e^{Dz}) at z=1+i*pi
+  D   n   log10 H   eta     needed (D+n)   eta/needed
+  1   8       9    +0.106        9         +0.012
+  1  16      23    +0.283       17         +0.017
+  1  32      54    +0.401       33         +0.012
+  1  48      90    +0.454       49         +0.009
+  2   8      11    +0.539       10         +0.054
+  2  16      25    +0.809       18         +0.045
+  2  32      58    +0.994       34         +0.029
+  2  48      95    +1.077       50         +0.022
+  3   8      15    +0.531       11         +0.048
+  3  16      34    +0.866       19         +0.046
+  3  32      76    +1.121       35         +0.032
+  3  48     122    +1.244       51         +0.024
+  4   8      19    +0.524       12         +0.044
+  4  16      42    +0.895       20         +0.045
+  4  32      92    +1.198       36         +0.033
+  4  48     146    +1.351       52         +0.026
+  6   8      29    +0.477       14         +0.034
+  6  16      60    +0.901       22         +0.041
+  6  32     128    +1.259       38         +0.033
+  6  48     198    +1.466       54         +0.027
+  8   8      41    +0.333       16         +0.021
+  8  16      85    +0.733       24         +0.031
+  8  32     177    +1.114       40         +0.028
+  8  48     272    +1.319       56         +0.024
