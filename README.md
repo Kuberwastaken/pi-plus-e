@@ -59,6 +59,23 @@ A proof therefore needs a new theorem: a genuinely mixed E/G approximation const
 
 An independent review (Claude Fable) ranked every candidate route at 1/10 or below. That included mixed linear forms, a Ramanujan-Machine-style search, factorial-base equidistribution, and contradictions from Nesterenko or Baker. The review's recommended next deliverable is a formalisation of Liouville's 1840 theorem that e is not a quadratic irrational. That would give the classical unconditional fact that π + e and π·e are not both rational.
 
+## The hunt (30 Nov 2026): five parallel attack routes, all dead
+
+Five agents each attacked the full theorem on a different route, behind a tamper-resistant checker (`Hunt/check.sh`).
+- **The checker.** It accepts only `theorem PiPlusE_main : Irrational (Real.pi + Real.exp 1)`, restated with fully qualified Mathlib names in a separate file. It rejects `sorry`, `axiom`, `native_decide`, macros, shadowing tricks and non-standard axioms.
+- **Controls.** It was tested against three cheats, which it rejects, and against a genuine proof of a true theorem, which it accepts.
+- **Result.** Nothing passed. Every Lean file in `Hunt/` compiles, with only `propext`, `Classical.choice` and `Quot.sound`.
+
+| Route | Where it died | Lean worth keeping |
+|---|---|---|
+| R1 mixed Hermite–Padé (shared denominator for e and π) | Mixed E/G Padé systems have heights ~exp(cN²) and both errors grow; factorial and lcm denominators make q_n divisible by every b, killing the divisibility criterion | `den_dvd_eventually_of_rational` (necessity theorem), `irrational_pi_add_e_of_rough` |
+| R2 extend the 2026 μ(π)=2 interpolation-determinant method | Roth-type gap needs w·λ² > ~225, but e-type approximations give w·λ² < 4 (≤ 0.022 observed); exact-value Gelfond count is one exponential direction short (dℓ = 2 < d+ℓ = 3) | obstruction certificates only |
+| R3 rigidity of approximations via e's Padé denominators B_n | Proved that n·‖B_n x‖ → 0 already forces x ∈ ℤ + ℤ(e−1)/2, so any incompatible property of π is equivalent to ℚ-independence of 1, e, π: no slack | `Bs_mul_exp_sub_As` (exact integral error formula), `forward_rigidity`, `rigid_iff`, `rigid_pi_iff_dependent` |
+| R4 Ramanujan-Machine search (259M continued fractions, ~19M order-3/4 recurrences) | Found 0 identities for π±e (418 known π/e ones rediscovered as control); combining separate schemes needs δ_π·δ_e ≥ 1 while explicit π schemes reach δ ≈ 0.16 | `irrational_pi_add_e_of_same_sign`, `irrational_pi_add_e_of_coprime_consecutive` |
+| R5 wildcard (double exponentials, Nesterenko, E-value units, modular forms, …) | Every known theorem about π is a genericity lower bound that π = r − e inherits from e; the Fischler–Rivoal unit bridge needs 1/π ∈ E, conjecturally false | **`exp_one_not_quadratic` (Liouville 1840), `irrational_exp_one`, π+e or π·e irrational** (and π/e, π+1/e, π²+e² variants) |
+
+**Shared diagnosis.** A proof needs a positive structural property that π has and e lacks. Examples would be a mixed E/G-function approximation system, exceptional approximations to π, or "e is not a G-value". No current tool supplies any of these. The strongest unconditional statement, π + e and π·e are not both rational, is now formalised in `Hunt/R5_Liouville.lean`.
+
 ## Build
 
 ```bash
