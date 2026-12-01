@@ -1,4 +1,4 @@
-# Hand-off v12: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v13: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250; no integer relation
@@ -79,7 +79,7 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Padé of e^z at 1+iπ; Hermite (1,e^z,…,e^{Dz}) at 1+iπ; directions j+ikπ | degree in π (hence in e after substitution) grows with the order; π-only control does as well |
 | Resultants / elimination between small forms | exponent → −0.93 |
 | Lattice combinations landing in Z[e+π] | small polynomials exist by counting; excluding a common root a/b is the continued fraction of θ |
-| μ(π) = 2 machinery | needs exponent > 2 strictly; H predicts exactly 2 |
+| μ(π) = 2 machinery (incl. the Sep 2026 interpolation determinant, with extra divisors / greedy columns / merged estimates) | its hypothesis is 'arbitrarily large q with \|π − p/q\| ≤ q^(−ν), ν > 2 fixed', false under H; needs m ≳ ε^(−2) approximants at exponent 2+ε, H supplies ≈ (ε log 1/ε)^(−3/2) counting multiples and Σ ε_k² converges (Round23/NOTES.md) |
 | Schneider–Lang with H as e^{ibez} = e^{iaz}e^{−ibπz} | rank 1: count 5/3 < 2 |
 | G_a × G_m × E^♮ with a CM curve; Tate curve at q = 1/e | parameter count computed (Round10/count.py): deficit +1.75 / +4 / +2 against +1 without the curve |
 | Stirling / Binet / Gamma reflection | heights e^{cN log N} against accuracy e^{−2πN} |

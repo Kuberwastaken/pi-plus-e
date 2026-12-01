@@ -1,0 +1,15 @@
+x=0/1-e gbar=1.000 eps=0.05   exact N=42      claimed asymptotic=61.1      ratio=0.687
+x=0/1-e gbar=1.000 eps=0.02   exact N=128     claimed asymptotic=162.0     ratio=0.790
+x=0/1-e gbar=1.000 eps=0.01   exact N=302     claimed asymptotic=358.7     ratio=0.842
+x=0/1-e gbar=1.000 eps=0.005  exact N=714     claimed asymptotic=822.1     ratio=0.868
+x=17/3-e gbar=1.000 eps=0.05   exact N=25      claimed asymptotic=20.4      ratio=1.226
+x=17/3-e gbar=1.000 eps=0.02   exact N=86      claimed asymptotic=54.0      ratio=1.593
+x=17/3-e gbar=1.000 eps=0.01   exact N=172     claimed asymptotic=119.6     ratio=1.439
+x=17/3-e gbar=1.000 eps=0.005  exact N=343     claimed asymptotic=274.0     ratio=1.252
+x=41/7-e gbar=4.467 eps=0.05   exact N=52      claimed asymptotic=39.0      ratio=1.332
+x=41/7-e gbar=4.467 eps=0.02   exact N=130     claimed asymptotic=103.4     ratio=1.258
+x=41/7-e gbar=4.467 eps=0.01   exact N=279     claimed asymptotic=228.9     ratio=1.219
+x=41/7-e gbar=4.467 eps=0.005  exact N=581     claimed asymptotic=524.7     ratio=1.107
+x=100/9-e gbar=1.000 eps=0.05   exact N=38      claimed asymptotic=6.8       ratio=5.593
+x=100/9-e gbar=1.000 eps=0.02   exact N=86      claimed asymptotic=18.0      ratio=4.778
+x=100/9-e gbar=1.000 eps=0.01   exact N=169     claimed asymptotic=39.9      ratio=4.240

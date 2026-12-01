@@ -19,9 +19,11 @@ verification, in the order a reader needs it. θ = π + e; H is the hypothesis �
 | 10 | At least one of π + e, π − e is irrational | PiPlusE/Basic.lean |
 | 12 | Zero–one law: 1, e, π are Q-independent ⟺ for every B ≥ 1, B·Q_n·π is ≥ 1/(8n+8) from Z infinitely often; Padé recurrence; e irrational | Round22/ZeroOne.lean |
 | 13 | Given Nesterenko's theorem as a hypothesis: any Q-linear relation among 1, e, π makes e^e transcendental. Given Gelfond's: π/e ∈ Q ⇒ e^e transcendental; π·e ∈ Q ⇒ e^(1/e) transcendental | Round22/Dichotomy.lean |
+| 15 | **Unconditional:** e is transcendental (Hermite); π + e or π·e is irrational, indeed transcendental; at most one f ∈ Q[X] modulo constants has π + f(e) rational | Round23/Hermite.lean |
+| 14 | Given Nesterenko's theorem as a hypothesis: any Q-linear relation among 1, e, π makes e^e transcendental over Q(e) (so e, e^e algebraically independent); anything transcendental over Q(π, e^π) becomes transcendental over Q(e, e^e) (so e, e^e, Γ(1/4) independent) | Round23/AlgIndep.lean |
 | 11 | Explicit Padé integers Q_n, P_n with \|Q_n·e − P_n\| ≤ 3/(4^n n!); H ⇒ b·Q_n·π is within 3b/(4^n n!) of an integer for every n; one good n per candidate b suffices for irrationality | Round21/Pade.lean |
 
-Certified but not in Lean (Arb ball arithmetic): H ⇒ b ≥ 10^100014 (Round19/frontier.py); no relation A·e + B·π + C = 0 with |A|, |B| ≤ 10^99996 (Round22/frontier2.py).
+Certified but not in Lean (Arb ball arithmetic): H ⇒ b ≥ 10^100014 (Round19/frontier.py); no relation A·e + B·π + C = 0 with |A|, |B| ≤ 10^99996 (Round22/frontier2.py); no polynomial relation P(π, e) = 0 of degree ≤ 2 / 3 / 4 / 6 / 8 with coefficients ≤ 10^166665 / 10^49998 / 10^26665 / 10^7140 / 10^2219 (Round23/algfront.py).
 
 ## 2. What the world looks like if π + e is rational
 

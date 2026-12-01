@@ -1,0 +1,6 @@
+degree<=2, 5 monomials, 100000 digits: no polynomial relation P(pi,e)=0 with all |coefficients| <= 10^16665   (LLL 1s, total 2s)
+degree<=2, 5 monomials, 1000000 digits: no polynomial relation P(pi,e)=0 with all |coefficients| <= 10^166665   (LLL 37s, total 130s)
+degree<=3, 9 monomials, 500000 digits: no polynomial relation P(pi,e)=0 with all |coefficients| <= 10^49998   (LLL 26s, total 74s)
+degree<=4, 14 monomials, 400000 digits: no polynomial relation P(pi,e)=0 with all |coefficients| <= 10^26665   (LLL 37s, total 110s)
+degree<=6, 27 monomials, 200000 digits: no polynomial relation P(pi,e)=0 with all |coefficients| <= 10^7140   (LLL 61s, total 330s)
+degree<=8, 44 monomials, 100000 digits: no polynomial relation P(pi,e)=0 with all |coefficients| <= 10^2219   (LLL 179s, total 424s)
