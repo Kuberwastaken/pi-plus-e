@@ -23,5 +23,8 @@ def simplest(ln,ld,hn,hd):
         p0,q0,p1,q1=p1,q1,a*p1+p0,a*q1+q0; steps+=1
         ln,ld,hn,hd=hd,hn-a*hd,ld,ln-a*ld      # reciprocals swap the order
 q,steps=simplest(lo_n,den,hi_n,den)
-print(f"digits={digits}: interval width 2^{math.floor(math.log2(num_rad))+1+E}; common CF terms={steps}; "
-      f"any rational in the interval has denominator >= 10^{int(q.bit_length()*0.30102999566)}   ({time.time()-t0:.1f}s)")
+k=int((q.bit_length()-1)*0.30102999566)
+while 10**(k+1)<=q: k+=1
+while 10**k>q: k-=1
+assert 10**k<=q<10**(k+1)
+print(f"digits={digits}: common CF terms={steps}; any rational in the interval has denominator >= 10^{k} (exact comparison)   ({time.time()-t0:.1f}s)")

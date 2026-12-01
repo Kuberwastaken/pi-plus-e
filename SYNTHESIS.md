@@ -1,6 +1,6 @@
 # π + e: what is proved, what any proof must do, and where the cracks are
 
-Status after 20 rounds: `Irrational (π + e)` is NOT proved. This file collects everything that survived
+Status after 21 rounds: `Irrational (π + e)` is NOT proved. This file collects everything that survived
 verification, in the order a reader needs it. θ = π + e; H is the hypothesis θ = a/b.
 
 ## 1. Machine-checked theorems (Lean 4.33.1 + Mathlib, standard axioms, no sorry)
@@ -17,6 +17,7 @@ verification, in the order a reader needs it. θ = π + e; H is the hypothesis �
 | 8 | Limit-point, fixed-gap and measure criteria; e irrational; \|N·e − M\| ≥ 1/((N+1)(N−1)!) | Round15/limit/Limit.lean |
 | 9 | Leading-coefficient criterion for small integer polynomials at θ | Round7/LeadCoeff.lean |
 | 10 | At least one of π + e, π − e is irrational | PiPlusE/Basic.lean |
+| 11 | Explicit Padé integers Q_n, P_n with \|Q_n·e − P_n\| ≤ 3/(4^n n!); H ⇒ b·Q_n·π is within 3b/(4^n n!) of an integer for every n; one good n per candidate b suffices for irrationality | Round21/Pade.lean |
 
 Certified but not in Lean (Arb ball arithmetic, 200,000 digits, Round19/frontier.py): H ⇒ b ≥ 10^100014.
 
@@ -27,7 +28,8 @@ Each line is a consequence of H; none contradicts a known theorem. The right-han
 | Consequence of H | Uses |
 |---|---|
 | The factorial digits of π equal n − 2 for all n > b | series for e |
-| π has irrationality exponent exactly 2 (known unconditionally: ≤ 7.11) | e's measure |
+| π has irrationality exponent exactly 2 — no longer distinguishing: an OpenAI preprint (24 Sep 2026) claims μ(π) = 2 unconditionally (not verified by me) | e's measure |
+| Sharper: q²\|π − p/q\| is as small as c·log log q / log q infinitely often; Σ_{n≤X} 1/(n² sin² n) ≍ (log X/log log X)³; Σ 1/(n²(log n)^s sin² n) converges iff s ≥ 3 | e's continued fraction (ChatGPT R20, audited) |
 | e^e = e^{a/b}·e^{−π}, so e and e^e are algebraically independent, and e^e is transcendental | Nesterenko (π, e^π independent) |
 | e^{π²} is transcendental | Brownawell–Waldschmidt (two of π, e, e^{π²} are independent) |
 | e^{i·b·e} = ±e^{i·a}: the E-function e^{ibz} takes the same value up to sign at z = e and z = a/b | e^{iπ} = −1 |
@@ -73,11 +75,12 @@ is not small enough.
 
 ## 5. What would change my assessment
 
-* An unconditional theorem that upgrades any line of §2 to a contradiction (for instance a proof that e^e, e and
-  e^π are algebraically dependent would refute nothing, but a proof that π has an approximation of exponent > 2
-  infinitely often would finish immediately).
+* A logarithmic-scale irrationality measure for π: q²·|π − p/q|·(log q / log log q) → ∞, or its mean-square form
+  Σ_{n≤X} 1/(n² sin² n) = o((log X / log log X)³) along a sequence. Either finishes. The claimed μ(π) = 2 theorem
+  gives q^(−2−ε) for fixed ε with no rate; this asks for ε(q) ≈ log log q / log q, and for π to beat e there.
 * A transcendence-degree-3 theorem for few exponentials.
 * A series or integral for π with denominators dividing n! and tail o(1/n!·n) — crack A.
+(An earlier version listed "μ(π) > 2 would finish". If the claimed μ(π) = 2 result holds, that is impossible.)
 
 ## 6. Scores
 Progress toward the proof across 19 rounds: 2/10. −5 no mechanism exists in any of the routes; −2 several rounds
