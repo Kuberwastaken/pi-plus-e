@@ -57,7 +57,7 @@ Brute force over all q up to 4·10¹¹ (no polynomials at all) for the smallest 
 | Bernstein N=48 | q = 364719251520, form 4.4e-5 | q′ = −195379178620, s = 4.3e-6 | 10.4 |
 | free, deg U=42 | q = −144541570944, form 2.6e-3 | q′ = −134592636700, s = 1.2e-5 | 219 |
 
-Weeks of certificate search are matched or beaten by a 6-minute loop over q.
+Three rounds of certificate search are matched or beaten by a loop over q that runs in 6 to 9 minutes.
 
 **Ceiling of the framework.** Along the records, −log s / log q stays in 0.41–0.48 (Dirichlet's 1/2 for two
 numbers). The best forms for θ alone found in Round 7 have exponent ≈ 1 in the same normalisation
