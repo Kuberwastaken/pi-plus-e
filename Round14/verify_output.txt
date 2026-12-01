@@ -1,0 +1,13 @@
+T = A'+A      : True
+T = (1+t^2)B' : True
+T = adjoint(L): True
+L(e^t) = 0 : True
+L(4/(1+t^2)) = 0 : True
+d/dt[e^t(1+t^2)/4] = (t + 1)**2*exp(t)/4
+T(w^k R) has (alpha,beta,sigma,tau,rho)=0 : 120/120
+T(w^3R)/w at 0,1 : 6*r0 24*r1
+T(w^4R)/w at 0,1 : 0 0
+in Gamma_0: True  (q,m,n) = (-12, 33, 38)
+in Gamma_0: True  (q,m,n) = (56, -148, -167)
+in Gamma_0: True  (q,m,n) = (-1540, 4085, 4613)
+det = 384

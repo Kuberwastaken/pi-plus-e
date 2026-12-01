@@ -1,4 +1,4 @@
-# Hand-off v5: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v6: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250.
@@ -34,14 +34,24 @@ S5. Free positive family — SUFFICIENT; fully machine-checked reduction (Round1
     CLAIM NEEDED: an explicit rule (q_n, U_n) with 0 < P ≤ ε_n → 0.  Equivalently: integer polynomials U_n
     approximating q_n·Φ, Φ the analytic solution of G + G′ = −1 (Φ(0) = 1 − e + π/4, Φ′(0) = 2e − π/4 − 2),
     closely enough in C² near 0 and with the weight (t−1)² near 1, from one side.
-    Known: lattice search finds members with max P·7 ≤ 0.0037 at deg U = 42; no pattern.  The requirement is
-    stronger than irrationality of π+e (q must be a simultaneous denominator of e and π/4).
+    STATUS (Round 14): S5 is now CLASSIFIED and is circular.  With u = ∫P e^t = q·e + m, v = ∫4P/(1+t²) = q·π + n,
+    positivity forces u, v > 0 and 1/4 < u/v < e/2, so each certificate IS an integer q with fract(q·e) and
+    fract(q·π) simultaneously small; the form value u + v depends on q alone.  Conversely (ChatGPT R14, density
+    of the trivial lattice + positivity lift; read and not faulted, not formalised) every such q has a certificate.
+        S5 ⟺ S6:  for every ε > 0 there is an integer q with 0 < fract(q·e) + fract(q·π) < ε (ratio in the cone).
+    Lean: `EndState.irrational_pi_add_e_of_fract` (S6 ⇒ target), `FreeFamily.irrational_combo_of_free`
+    (S5 ⇒ A·e + B·π irrational for all integers with 0 < A + 4B, 0 < A·e + 2B) — Round14/Cone.lean.
+    S6 holds iff 1, e, π are Q-independent or satisfy a relation with slope in the cone; no polynomial
+    construction helps to prove it.  A brute-force loop over q reproduces or beats every certificate found.
+    DO NOT send more positive-polynomial constructions for this weight: they are equivalent to S6.
     Earlier forms (three arithmetic conditions, Round 12; single measure on [0,1/4], Round 11) are in the notes.
 
 Finite-precision numerics always "confirm" these and prove nothing: the hypothetical denominator exceeds 10^250
 and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 
 ## What a real crack would look like
+- A representation of θ (or of a relation between e and π) that is NOT a direct sum of an e-part and a π-part.
+  The only known coupling is e^{iπ} = −1; under H it reads e^{ie} = −e^{ia/b}, a value of exp at a transcendental point.
 - A handle on π modulo e-adapted integers (m!, or e's Padé denominators), or on e modulo π-adapted integers.
 - Any provable statement about infinitely many factorial-base digits of π beyond "not eventually 0 or n−1".
 - An identity A(ξ) + π·B(ξ) = 0 among values of E-functions at algebraic points (Beukers' lifting then refutes H).
@@ -72,6 +82,8 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Even polynomials only (no ln 2 term) | no small certificates up to degree 96 (Round12/even_search2.py) |
 | Operators preserving the certificate lattice | F ↦ T·F with T(1)=T(i)=1, T′(i)=0 only adds trivial elements |
 | p-adic (Frobenius) structure of the single-measure moment denominators (ChatGPT R13) | verified, but the rational control (1+t)dν has the same first-layer cancellations; no denominators remain in S5 |
+| Positive polynomial certificates against e^t + 4/(1+t²) (Rounds 11–13, Bernstein and free family) | classified in Round 14: equivalent to simultaneous approximation of (e, π); exponent ceiling 1/2; the measure is a direct sum and the halves never interact |
+| Same density argument for a single positive measure (ChatGPT's proposed next step) | predicted to give 'certificates exist ⟺ θ irrational', a completeness statement with no construction |
 | Carry algorithm for nonnegative weights; Rodrigues determinant annihilating the arctan part | best form 1.45; +1375 at order 20 (ChatGPT R13) |
 | "real zero ⇒ p-adic zero" comparison | false in the same system: cos(G(z)) + 1 is 0 over R and 2 over Q_3 at z = 1 |
 | Generating function of ⌈m!π⌉ | coefficientwise restatement of S1 |
