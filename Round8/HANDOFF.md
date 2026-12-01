@@ -1,4 +1,4 @@
-# Hand-off v7: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v8: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250.
@@ -60,8 +60,9 @@ Finite-precision numerics always "confirm" these and prove nothing: the hypothet
 and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 
 ## What a real crack would look like
-- An unconditional identity placing π, √π or another G-/Stokes constant in Frac(E), or a proof that the single phase
-  coefficient √π/2 of ∫₀¹e^{−t²}dt cannot be algebraic over Frac(E) with non-constant image (Round16_17/NOTES.md).
+- An unconditional identity placing π, √π or another G-/Stokes constant in Frac(E); or algebraic independence of
+  e, π, erf(1) (equivalently a division property for the Gaussian ring, Round18/NOTES.md). Both are stronger than the target.
+  A test for any proposed 'lifting' argument: it must fail for the twin e^{3x} − e·e^{2x}, which vanishes at 1.
 - A representation of θ (or of a relation between e and π) that is NOT a direct sum of an e-part and a π-part.
   The only known coupling is e^{iπ} = −1; under H it reads e^{ie} = −e^{ia/b}, a value of exp at a transcendental point.
 - A handle on π modulo e-adapted integers (m!, or e's Padé denominators), or on e modulo π-adapted integers.
@@ -98,6 +99,7 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | e modulo π-adapted denominators (Hata, Salikhov, Zeilberger–Zudilin, t^{4n}(1−t)^{4n}) | denominators are geometric, largest factorial factor 1!–11!; provable ‖N e‖ bound 10^−560 against a needed 10^−102 at n = 60; with factorial structure it is S1 |
 | External archive highreading/e-plus-pi-open-research (Oct 2026) | audited: best constructions have exponent −0.83 and −0.997; direct-sum weight only; no formal proofs |
 | Fischler–Rivoal morphism Φ: E → exponential polynomials (arXiv:2610.16603; ChatGPT R16–17) | under H, π ∈ E with Φ(π) = r − e^z; a contradiction needs 'a phase coefficient algebraic over Frac(E) is Φ-constant' for √π, a case of the open E/G separation conjecture and stronger than the target; the quantitative Gaussian bound |4n·I_n² + e − c| ≥ C e^{−n} is equivalent to θ ≠ c |
+| Restricted Gaussian lifting: M_r = 4x(F+D)² + e^{3x} − r·e^{2x}, divide by x−1, contradict E-operator singularity rules (ChatGPT R18) | M_r = (π−r)e^{2x} + e^{3x}; the twin e^{3x} − e·e^{2x} vanishes at 1 unconditionally with the same operator, so the division step for this function IS the target; for the Gaussian ring it is equivalent to algebraic independence of e, π, erf(1); outside Fischler–Rivoal's Conjecture 3 (quadratic, products not mixed) |
 | Positive polynomial certificates against e^t + 4/(1+t²) (Rounds 11–13, Bernstein and free family) | classified in Round 14: equivalent to simultaneous approximation of (e, π); exponent ceiling 1/2; the measure is a direct sum and the halves never interact |
 | Same density argument for a single positive measure (ChatGPT's proposed next step) | predicted to give 'certificates exist ⟺ θ irrational', a completeness statement with no construction |
 | Carry algorithm for nonnegative weights; Rodrigues determinant annihilating the arctan part | best form 1.45; +1375 at order 20 (ChatGPT R13) |
