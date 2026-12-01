@@ -92,3 +92,4 @@ Credits: Kuber Mehta, with Claude (Anthropic), 30 Nov 2026.
 * `Round7/LeadCoeff.lean` — leading-coefficient criterion (Lean, standard axioms): if π+e = a/b then b divides the top coefficient of every integer polynomial W with |W(π+e)|·b^deg < 1. Nonvanishing reduces to the top coefficient; the missing ingredient is an explicit small family.
 * `Round7/NOTES.md` — literature sweep (searched 2026-12-01), pattern hunt on best forms (nothing found), lattice reformulation.
 * `Round8/` — independent review. `ERRATA.md` corrects Rounds 6-7 (baseline at fixed degree is η → d, not 1). `R8.lean`: b-free factorial criterion and the "shift" criterion. `HANDOFF.md`: the four equivalent open sub-claims and the list of dead routes.
+* `Round9/` — two outside proposals tested (3-adic certificate; CM group, generating function, wider E-function identity search): all negative. `Digits.lean`: exact factorial-digit criterion. `Round8/HANDOFF.md` is now v2 (equivalences corrected).
