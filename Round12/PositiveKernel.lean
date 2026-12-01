@@ -17,6 +17,8 @@ No `sorry`, no `native_decide`.  This does NOT prove π + e irrational: the fami
 -/
 import Mathlib.Analysis.Real.Pi.Irrational
 import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Calculus.Deriv.Polynomial
+import Mathlib.Topology.Algebra.Polynomial
 
 open Real intervalIntegral Finset
 
@@ -425,6 +427,130 @@ theorem certified_form_14 :
 
 end PosKernel
 
+
+/-! ## Round 13: a free family — the three arithmetic conditions solved in closed form
+
+For EVERY real `q` and EVERY real polynomial `U` put
+  `L = (5X-1)U + (X²-1)U'`,  `S₁ = (X-1)L`,  `S = (1+X²)S₁`,  `G = (1+X²)S`,  `P = q + G + G'`.
+Then  `∫₀¹ P(t)(e^t + 4/(1+t²)) dt = q(π+e) − (q + 9U(0) + 5U'(0))`  (`integral_free`).
+With integer `q`, `U` the right-hand side is an integer form in π+e, so no arithmetic side condition is left:
+π + e is irrational as soon as integer `(q, U)` exist with `0 < P ≤ ε` on (0,1) for every ε
+(`irrational_pi_add_e_of_free`). -/
+
+namespace FreeFamily
+open Polynomial
+
+noncomputable def Lp (U : ℝ[X]) : ℝ[X] := (5 * X - 1) * U + (X ^ 2 - 1) * derivative U
+noncomputable def S1 (U : ℝ[X]) : ℝ[X] := (X - 1) * Lp U
+noncomputable def Mp (U : ℝ[X]) : ℝ[X] := (1 + X) ^ 3 * (X - 1) ^ 2 * U
+noncomputable def Sp (U : ℝ[X]) : ℝ[X] := (1 + X ^ 2) * S1 U
+noncomputable def Gp (U : ℝ[X]) : ℝ[X] := (1 + X ^ 2) * Sp U
+noncomputable def Pp (q : ℝ) (U : ℝ[X]) : ℝ[X] := C q + Gp U + derivative (Gp U)
+
+lemma key1 (U : ℝ[X]) : derivative (Mp U) = (1 + X) ^ 2 * S1 U := by
+  have h3 : (C (3:ℝ) : ℝ[X]) = 3 := map_ofNat C 3
+  have h2 : (C (2:ℝ) : ℝ[X]) = 2 := map_ofNat C 2
+  simp only [Mp, S1, Lp, derivative_mul, derivative_pow, derivative_add, derivative_sub,
+    derivative_one, derivative_X, Nat.cast_ofNat, h3, h2]
+  ring
+
+lemma key2 (U : ℝ[X]) :
+    Gp U + derivative (Gp U) = (1 + X ^ 2) * ((1 + X) ^ 2 * S1 U + derivative (Sp U)) := by
+  have hd : derivative (1 + X ^ 2 : ℝ[X]) = 2 * X := by
+    have h2 : (C (2:ℝ) : ℝ[X]) = 2 := map_ofNat C 2
+    simp only [derivative_add, derivative_one, derivative_pow, derivative_X, Nat.cast_ofNat, h2]
+    ring
+  rw [Gp, derivative_mul, hd]
+  generalize derivative (Sp U) = D
+  simp only [Sp]
+  ring
+
+/-- The universal identity: no condition on `q`, `U`. -/
+theorem integral_free (q : ℝ) (U : ℝ[X]) :
+    (∫ t in (0:ℝ)..1, (Pp q U).eval t * (rexp t + 4 / (1 + t ^ 2)))
+      = q * (π + rexp 1) - (q + 9 * U.eval 0 + 5 * (derivative U).eval 0) := by
+  have hd : ∀ t ∈ Set.uIcc (0:ℝ) 1, HasDerivAt
+      (fun t : ℝ => (q + (Gp U).eval t) * rexp t + 4 * q * Real.arctan t
+        + 4 * ((Mp U).eval t + (Sp U).eval t))
+      ((Pp q U).eval t * (rexp t + 4 / (1 + t ^ 2))) t := by
+    intro t _
+    have h1 := ((hasDerivAt_const t q).fun_add ((Gp U).hasDerivAt t)).fun_mul (Real.hasDerivAt_exp t)
+    have h2 := (Real.hasDerivAt_arctan t).const_mul (4 * q)
+    have h3 := (((Mp U).hasDerivAt t).fun_add ((Sp U).hasDerivAt t)).const_mul 4
+    have e1 : (derivative (Mp U)).eval t = (1 + t) ^ 2 * (S1 U).eval t := by
+      rw [key1]; simp
+    have e2 : (Gp U).eval t + (derivative (Gp U)).eval t
+        = (1 + t ^ 2) * ((1 + t) ^ 2 * (S1 U).eval t + (derivative (Sp U)).eval t) := by
+      have := congrArg (Polynomial.eval t) (key2 U)
+      simpa using this
+    have e3 : (Pp q U).eval t = q + (Gp U).eval t + (derivative (Gp U)).eval t := by
+      simp [Pp]
+    have e4 : (derivative (Gp U)).eval t
+        = (1 + t ^ 2) * ((1 + t) ^ 2 * (S1 U).eval t + (derivative (Sp U)).eval t) - (Gp U).eval t := by
+      linarith
+    refine ((h1.fun_add h2).fun_add h3).congr_deriv ?_
+    rw [e3, e1, e4]
+    have hne : (1 + t ^ 2) ≠ 0 := by positivity
+    field_simp
+    ring
+  have hcont : Continuous fun t : ℝ => (Pp q U).eval t * (rexp t + 4 / (1 + t ^ 2)) :=
+    (Pp q U).continuous.mul
+      (Real.continuous_exp.add (Continuous.div (by fun_prop) (by fun_prop) (fun t => by positivity)))
+  rw [integral_eq_sub_of_hasDerivAt hd (hcont.intervalIntegrable _ _)]
+  simp [Gp, Sp, S1, Lp, Mp, Real.arctan_one, Real.arctan_zero]
+  ring
+
+/-- **Free-family criterion.**  No arithmetic hypothesis: integer `q`, integer polynomial `U`,
+and `0 < P_{q,U} ≤ ε` on (0,1) for every ε. -/
+theorem irrational_pi_add_e_of_free
+    (h : ∀ ε : ℝ, 0 < ε → ∃ (q : ℤ) (U : ℤ[X]),
+      (∀ t ∈ Set.Ioo (0:ℝ) 1, 0 < (Pp q (U.map (Int.castRingHom ℝ))).eval t) ∧
+      (∀ t ∈ Set.Icc (0:ℝ) 1, (Pp q (U.map (Int.castRingHom ℝ))).eval t ≤ ε)) :
+    Irrational (π + rexp 1) := by
+  apply PosKernel.irrational_of_pos_small_forms
+  intro ε hε
+  obtain ⟨q, U, hpos, hle⟩ := h (ε / 7) (by positivity)
+  set P : ℝ[X] := Pp q (U.map (Int.castRingHom ℝ)) with hP
+  have hwc : Continuous fun t : ℝ => rexp t + 4 / (1 + t ^ 2) :=
+    Real.continuous_exp.add (Continuous.div (by fun_prop) (by fun_prop) (fun t => by positivity))
+  have hfc : Continuous fun t : ℝ => P.eval t * (rexp t + 4 / (1 + t ^ 2)) := P.continuous.mul hwc
+  have hwpos : ∀ t : ℝ, 0 < rexp t + 4 / (1 + t ^ 2) := fun t => by positivity
+  have hw7 : ∀ t ∈ Set.Icc (0:ℝ) 1, rexp t + 4 / (1 + t ^ 2) ≤ 7 := by
+    intro t ht
+    have h1 : rexp t ≤ rexp 1 := Real.exp_le_exp.mpr ht.2
+    have h2 : rexp 1 < 3 := lt_trans Real.exp_one_lt_d9 (by norm_num)
+    have h3 : (4:ℝ) / (1 + t ^ 2) ≤ 4 := by
+      rw [div_le_iff₀ (by positivity)]; nlinarith [sq_nonneg t]
+    linarith
+  have hIpos : 0 < ∫ t in (0:ℝ)..1, P.eval t * (rexp t + 4 / (1 + t ^ 2)) :=
+    intervalIntegral_pos_of_pos_on (hfc.intervalIntegrable _ _)
+      (fun t ht => mul_pos (hpos t ht) (hwpos t)) one_pos
+  have hIle : (∫ t in (0:ℝ)..1, P.eval t * (rexp t + 4 / (1 + t ^ 2))) ≤ ε := by
+    have hmono := integral_mono_on (a := (0:ℝ)) (b := 1) zero_le_one (hfc.intervalIntegrable _ _)
+      (intervalIntegrable_const (μ := MeasureTheory.volume))
+      (fun t ht => by
+        have hp := hle t ht
+        have hw := hw7 t ht
+        have hw0 := (hwpos t).le
+        calc P.eval t * (rexp t + 4 / (1 + t ^ 2)) ≤ ε / 7 * (rexp t + 4 / (1 + t ^ 2)) :=
+              mul_le_mul_of_nonneg_right hp hw0
+          _ ≤ ε / 7 * 7 := mul_le_mul_of_nonneg_left hw (by positivity)
+          _ = ε := by ring)
+    simpa using hmono
+  have hval := integral_free (q : ℝ) (U.map (Int.castRingHom ℝ))
+  have h0 : (U.map (Int.castRingHom ℝ)).eval 0 = ((U.eval 0 : ℤ) : ℝ) := by
+    simpa using Polynomial.eval_zero_map (Int.castRingHom ℝ) U
+  have h1 : (derivative (U.map (Int.castRingHom ℝ))).eval 0 = (((derivative U).eval 0 : ℤ) : ℝ) := by
+    rw [derivative_map]; simpa using Polynomial.eval_zero_map (Int.castRingHom ℝ) (derivative U)
+  refine ⟨q, -(q + 9 * U.eval 0 + 5 * (derivative U).eval 0), ?_⟩
+  have hform : (q:ℝ) * (π + rexp 1) + ((-(q + 9 * U.eval 0 + 5 * (derivative U).eval 0) : ℤ) : ℝ)
+      = ∫ t in (0:ℝ)..1, P.eval t * (rexp t + 4 / (1 + t ^ 2)) := by
+    rw [hP, hval, h0, h1]; push_cast; ring
+  rw [hform]
+  exact ⟨hIpos, hIle⟩
+
+end FreeFamily
+
 #print axioms PosKernel.irrational_of_pos_small_forms
 #print axioms PosKernel.integral_eq
 #print axioms PosKernel.irrational_pi_add_e_of_kernels
@@ -432,3 +558,5 @@ end PosKernel
 #print axioms PosKernel.form_of_certificate
 #print axioms PosKernel.irrational_pi_add_e_of_certificates
 #print axioms PosKernel.certified_form_14
+#print axioms FreeFamily.integral_free
+#print axioms FreeFamily.irrational_pi_add_e_of_free

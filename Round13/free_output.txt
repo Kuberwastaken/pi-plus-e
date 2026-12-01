@@ -1,0 +1,1 @@
+200 random (q,U): all three arithmetic conditions hold and n = -(q+9U(0)+5U'(0)): True
