@@ -1,6 +1,6 @@
 # π + e: what is proved, what any proof must do, and where the cracks are
 
-Status after 21 rounds: `Irrational (π + e)` is NOT proved. This file collects everything that survived
+Status after 22 rounds: `Irrational (π + e)` is NOT proved. This file collects everything that survived
 verification, in the order a reader needs it. θ = π + e; H is the hypothesis θ = a/b.
 
 ## 1. Machine-checked theorems (Lean 4.33.1 + Mathlib, standard axioms, no sorry)
@@ -17,9 +17,11 @@ verification, in the order a reader needs it. θ = π + e; H is the hypothesis �
 | 8 | Limit-point, fixed-gap and measure criteria; e irrational; \|N·e − M\| ≥ 1/((N+1)(N−1)!) | Round15/limit/Limit.lean |
 | 9 | Leading-coefficient criterion for small integer polynomials at θ | Round7/LeadCoeff.lean |
 | 10 | At least one of π + e, π − e is irrational | PiPlusE/Basic.lean |
+| 12 | Zero–one law: 1, e, π are Q-independent ⟺ for every B ≥ 1, B·Q_n·π is ≥ 1/(8n+8) from Z infinitely often; Padé recurrence; e irrational | Round22/ZeroOne.lean |
+| 13 | Given Nesterenko's theorem as a hypothesis: any Q-linear relation among 1, e, π makes e^e transcendental. Given Gelfond's: π/e ∈ Q ⇒ e^e transcendental; π·e ∈ Q ⇒ e^(1/e) transcendental | Round22/Dichotomy.lean |
 | 11 | Explicit Padé integers Q_n, P_n with \|Q_n·e − P_n\| ≤ 3/(4^n n!); H ⇒ b·Q_n·π is within 3b/(4^n n!) of an integer for every n; one good n per candidate b suffices for irrationality | Round21/Pade.lean |
 
-Certified but not in Lean (Arb ball arithmetic, 200,000 digits, Round19/frontier.py): H ⇒ b ≥ 10^100014.
+Certified but not in Lean (Arb ball arithmetic): H ⇒ b ≥ 10^100014 (Round19/frontier.py); no relation A·e + B·π + C = 0 with |A|, |B| ≤ 10^99996 (Round22/frontier2.py).
 
 ## 2. What the world looks like if π + e is rational
 
@@ -45,7 +47,7 @@ creates no new number whose exponential is algebraic, and the theorems guarantee
 H leaves degree 2 available. A contradiction needs a guaranteed degree 3; the known large-degree bounds (of the
 shape dℓ/(d+ℓ), from memory) need about 36 exponentials for that, far more than H can keep inside a small field.
 
-## 3. Four tests any proposed proof must pass
+## 3. Five tests any proposed proof must pass
 
 1. **Certificates are complete and empty.** By #5 a positivity certificate exists for every true inequality
    q·θ > m. Studying which polynomials exist cannot help; only an explicit infinite family with a uniform proof can.
@@ -54,6 +56,9 @@ shape dℓ/(d+ℓ), from memory) need about 36 exponentials for that, far more t
    independence of 1, e, π, not the target (Round 14).
 3. **The twin test.** e^{3x} − e·e^{2x} vanishes at x = 1 with no hypothesis. A "lifting" or "division" argument
    that does not fail on this function proves nothing (Round 18).
+5. **The invariance test.** If π = r − e, every approximation property of π is a legal property of e, and theorems of
+   Roth/Schmidt/Ridout type allow the exceptional plane p₁ + p₂ = r·q. No approximation theorem can separate H
+   from its negation; the argument must use that π is a period and e an exponential value (Round 22).
 4. **The control test.** Replace e by a rational number close to it, or π by a rational: if the construction
    performs equally well, it has not used the arithmetic of both numbers (Rounds 5–6, π-only control).
 

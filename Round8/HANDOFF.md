@@ -1,4 +1,4 @@
-# Hand-off v11: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v12: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250; no integer relation
@@ -103,6 +103,8 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Restricted Gaussian lifting: M_r = 4x(F+D)² + e^{3x} − r·e^{2x}, divide by x−1, contradict E-operator singularity rules (ChatGPT R18) | M_r = (π−r)e^{2x} + e^{3x}; the twin e^{3x} − e·e^{2x} vanishes at 1 unconditionally with the same operator, so the division step for this function IS the target; for the Gaussian ring it is equivalent to algebraic independence of e, π, erf(1); outside Fischler–Rivoal's Conjecture 3 (quadratic, products not mixed) |
 | Homogeneous dynamics: H ⇒ the orbit of π diverges on average; prove non-escape for π via theta sums (ChatGPT R19/20) | implication correct (and stronger: H ⇒ CF of π is Hurwitzian from index ≈ 3b²); but non-escape for π needs information on infinitely many partial quotients of π, of which none exists; the Poisson/theta sum is the count of good approximations again; rational translates of e imitate π at every computable scale (Round20) |
 | Logarithmic Flint Hills: Σ_{n≤X} 1/(n² sin² n) = o((log X/log log X)³) along a sequence (ChatGPT R20) | correct sufficient condition about π alone; needs a log-scale irrationality measure for π, strictly better than e's; no period has one; the claimed μ(π) = 2 method gives no rate (Round21) |
+| Polynomial continued fractions (deg a ≤ 2, deg b ≤ 4, 1.3·10^8 candidates) for α·e + β·π, e·π, π/e and 40 other open mixed constants | zero hits; controls (e, π, log 2, Catalan, erfc-type, e^π via coth) all found (Round22) |
+| Any Roth/Schmidt/Ridout-type approximation theorem for π or for the pair (e, π) | cannot separate H: under H the good approximations lie in an allowed exceptional rational plane (Round22 §5) |
 | Positive polynomial certificates against e^t + 4/(1+t²) (Rounds 11–13, Bernstein and free family) | classified in Round 14: equivalent to simultaneous approximation of (e, π); exponent ceiling 1/2; the measure is a direct sum and the halves never interact |
 | Same density argument for a single positive measure (ChatGPT's proposed next step) | predicted to give 'certificates exist ⟺ θ irrational', a completeness statement with no construction |
 | Carry algorithm for nonnegative weights; Rodrigues determinant annihilating the arctan part | best form 1.45; +1375 at order 20 (ChatGPT R13) |
