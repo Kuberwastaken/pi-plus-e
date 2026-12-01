@@ -10,7 +10,7 @@ verification, in the order a reader needs it. θ = π + e; H is the hypothesis �
 | 1 | H ⇒ b > 10^250 | PiPlusE/Basic.lean |
 | 2 | **No integer relation A·e + B·π + C = 0 with \|A\|, \|B\| ≤ 10^163** other than 0 (new, Round 19) | Round19/HeightIndep_500.lean |
 | 3 | At most one rational s has e + s·π rational; if it exists, max(\|num s\|, den s)·den(e + sπ) > 10^163 (new) | same |
-| 4 | θ irrational ⟺ the factorial digits of π are not eventually n − 2 | Round9/Digits.lean |
+| 4 | θ irrational ⟺ the factorial digits of π are not eventually n − 2 (priority: R. Yu, arXiv:2606.17303, June 2026) | Round9/Digits.lean |
 | 5 | θ irrational ⟺ arbitrarily small positive two-kernel certificates exist (`TwoKernel.iff`) | Round15/lift/TwoKernelLift.lean |
 | 6 | Positive single-kernel certificates ⇒ A·e + B·π irrational for every integer pair in a cone | Round14/Cone.lean |
 | 7 | Free family: ∫₀¹ P·(e^t + 4/(1+t²)) = q(π+e) − integer with no side condition | Round13/PositiveKernel.lean |
@@ -32,10 +32,11 @@ Each line is a consequence of H; none contradicts a known theorem. The right-han
 | Consequence of H | Uses |
 |---|---|
 | The factorial digits of π equal n − 2 for all n > b | series for e |
-| π has irrationality exponent exactly 2 — no longer distinguishing: an OpenAI preprint (24 Sep 2026) claims μ(π) = 2 unconditionally (not verified by me) | e's measure |
+| π has irrationality exponent exactly 2 — no longer distinguishing: an OpenAI preprint (24 Sep 2026) claims μ(π) = 2 unconditionally (Lean statement published, method reused by Chudnovsky and Liu–Jiang–Zhang; unrefereed; not verified by me) | e's measure |
 | Sharper: q²\|π − p/q\| is as small as c·log log q / log q infinitely often; Σ_{n≤X} 1/(n² sin² n) ≍ (log X/log log X)³; Σ 1/(n²(log n)^s sin² n) converges iff s ≥ 3 | e's continued fraction (ChatGPT R20, audited) |
 | e^e = e^{a/b}·e^{−π}, so e and e^e are algebraically independent, and e^e is transcendental | Nesterenko (π, e^π independent) |
-| e^{π²} is transcendental | Brownawell–Waldschmidt (two of π, e, e^{π²} are independent) |
+| e^{π²} is transcendental | Brownawell–Waldschmidt (either e, π are algebraically independent, or e^{π²} is transcendental) |
+| 1/π ∉ E; π is a transcendental element of E ∩ G; e is a linear form in logarithms (e = r + i·Log(−1)) | Fischler–Rivoal arXiv:2610.16603; definitions (Round24) |
 | e^{i·b·e} = ±e^{i·a}: the E-function e^{ibz} takes the same value up to sign at z = e and z = a/b | e^{iπ} = −1 |
 | π is a value of an E-function; its image under the Fischler–Rivoal morphism is a/b − e^z; √π is not a ratio of E-values | arXiv:2610.16603 |
 | e is a period-type (G-) value | π = 4·arctan 1 |

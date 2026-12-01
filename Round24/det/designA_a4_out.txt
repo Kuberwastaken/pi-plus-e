@@ -1,0 +1,19 @@
+# quadrature check (n=3, entry[1][0]): 410.3333333333333333333333 410.3333333333333333333333
+# Design A, prefactor (t(1-t))^4
+# n deg log10|q|  log10|q*theta-m|  exponent=-log|form|/log q   log10|Delta| log10 D  log10 g  max log10 coef(G)  convergent?  | control: log10|pure-e det|  max log10 coef(G_e)
+  2  1     19.03     13.79   -0.724       8.81    5.28    0.30    7.41 False (best convergent below q gives   -18.41) |      -inf    0.00
+     primitive form coefficients (const, theta): [-10781478561061602493, 1839871704807085824]
+  3  1     36.57     28.14   -0.769      13.97   14.17    0.00    9.13 False (best convergent below q gives   -36.57) |      -inf    0.00
+     primitive form coefficients (const, theta): [-3705508415629764564826660659245654771, 632352862388292790189391894116128960]
+  4  1     55.30     47.08   -0.851      24.14   22.94    0.00   10.29 False (best convergent below q gives   -54.68) |      -inf    0.00
+     primitive form coefficients (const, theta): [-19942698273157087655260305831597237972001475414137848569, 3403263706970782740090865350261011816610669936382080000]
+  5  1     78.72     68.89   -0.875      34.24   34.65    0.00   11.88 False (best convergent below q gives   -78.53) |      -inf    0.00
+  6  1    104.36     92.12   -0.883      45.43   46.69    0.00   13.52 False (best convergent below q gives  -104.12) |      -inf    0.00
+  7  1    136.81    124.40   -0.909      60.84   63.56    0.00   15.13 False (best convergent below q gives  -136.45) |      -inf    0.00
+  8  1    170.17    155.94   -0.916      76.68   79.26    0.00   16.72 False (best convergent below q gives  -169.78) |      -inf    0.00
+  9  1    208.14    192.26   -0.924      94.85   97.42    0.00   18.50 False (best convergent below q gives  -209.30) |      -inf    0.00
+ 10  1    250.46    233.95   -0.934     116.24  117.70    0.00   20.30 False (best convergent below q gives  -250.24) |      -inf    0.00
+
+real	0m1.113s
+user	0m1.071s
+sys	0m0.016s

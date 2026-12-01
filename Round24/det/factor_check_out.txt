@@ -1,0 +1,15 @@
+ee 2 factor degrees: [(1, 1), (1, 1)] rational roots: [5, 1]  value at target: -1.9368425
+ee 3 factor degrees: [(1, 1), (2, 1)] rational roots: [17/4]  value at target: 1.4751652
+ee 4 factor degrees: [(2, 1), (2, 1)] rational roots: []  value at target: 2.2877735
+ee 5 factor degrees: [(2, 1), (3, 1)] rational roots: []  value at target: -0.99789354
+ee 6 factor degrees: [(3, 1), (3, 1)] rational roots: []  value at target: 2.5379927
+eg 2 factor degrees: [(2, 1)] rational roots: []  value at target: 3.7585055
+eg 3 factor degrees: [(3, 1)] rational roots: []  value at target: -29.654709
+eg 4 factor degrees: [(4, 1)] rational roots: []  value at target: 4426.4064
+eg 5 factor degrees: [(5, 1)] rational roots: []  value at target: 8683273.5
+eg 6 factor degrees: [(6, 1)] rational roots: []  value at target: -1.1860139e+10
+gg 2 factor degrees: [(2, 1)] rational roots: []  value at target: 142.34864
+gg 3 factor degrees: [(3, 1)] rational roots: []  value at target: -147044.66
+gg 4 factor degrees: [(4, 1)] rational roots: []  value at target: 6.9236809e+10
+gg 5 factor degrees: [(5, 1)] rational roots: []  value at target: -3.9688731e+15
+gg 6 factor degrees: [(6, 1)] rational roots: []  value at target: 4.0987801e+25

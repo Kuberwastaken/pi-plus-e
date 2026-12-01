@@ -1,0 +1,28 @@
+# mode eg, n = 12: 8 smallest log10 |eigenvalue - target|, and the sum of all negative ones
+  X_1 (E1) vs x_1         :   -33.68   -28.47   -23.70   -19.28   -15.17   -11.37    -7.89    -4.78   | #below -3: 8 of 12; sum of negatives   -146.83
+  X_2 (G1) vs x_2         :   -15.22   -10.78    -7.27    -4.33    -1.89    -0.31     0.15     0.45   | #below -3: 4 of 12; sum of negatives    -39.81
+  X_1+X_2 vs x_1+x_2      :   -12.58    -9.11    -5.92    -4.53    -1.86    -0.27     0.20     0.50   | #below -3: 4 of 12; sum of negatives    -34.27
+# mode eem, n = 12: 8 smallest log10 |eigenvalue - target|, and the sum of all negative ones
+  X_1 (E1) vs x_1         :   -33.68   -28.47   -23.70   -19.28   -15.17   -11.37    -7.89    -4.78   | #below -3: 8 of 12; sum of negatives   -146.83
+  X_2 (Em) vs x_2         :   -34.55   -29.34   -24.57   -20.15   -16.04   -12.23    -8.76    -5.65   | #below -3: 8 of 12; sum of negatives   -155.23
+  X_1+X_2 vs x_1+x_2      :   -27.70   -22.24   -18.71   -14.45   -11.13    -7.97    -4.56    -3.02   | #below -3: 8 of 12; sum of negatives   -110.22
+# mode ee2, n = 12: 8 smallest log10 |eigenvalue - target|, and the sum of all negative ones
+  X_1 (E1) vs x_1         :   -33.68   -28.47   -23.70   -19.28   -15.17   -11.37    -7.89    -4.78   | #below -3: 8 of 12; sum of negatives   -146.83
+  X_2 (E2x) vs x_2        :   -26.32   -21.72   -17.56   -13.74   -10.23    -7.04    -4.18    -1.72   | #below -3: 7 of 12; sum of negatives   -102.57
+  X_1+X_2 vs x_1+x_2      :   -26.26   -21.65   -17.49   -13.67   -10.17    -6.98    -4.13    -1.67   | #below -3: 7 of 12; sum of negatives   -102.02
+# mode ee, n = 12: 8 smallest log10 |eigenvalue - target|, and the sum of all negative ones
+  X_1 (E1) vs x_1         :   -33.68   -28.47   -23.70   -19.28   -15.17   -11.37    -7.89    -4.78   | #below -3: 8 of 12; sum of negatives   -146.83
+  X_2 (E2) vs x_2         :   -33.68   -28.47   -23.70   -19.28   -15.17   -11.37    -7.89    -4.78   | #below -3: 8 of 12; sum of negatives   -146.83
+  X_1+X_2 vs x_1+x_2      :   -26.77   -22.15   -18.02   -14.18   -10.70    -7.49    -4.67    -2.23   | #below -3: 7 of 12; sum of negatives   -106.73
+# mode gg, n = 12: 8 smallest log10 |eigenvalue - target|, and the sum of all negative ones
+  X_1 (G3) vs x_1         :   -14.88   -10.95    -7.69    -4.94    -2.68    -1.14    -0.51    -0.15   | #below -3: 4 of 12; sum of negatives    -42.94
+  X_2 (G1) vs x_2         :   -15.22   -10.78    -7.27    -4.33    -1.89    -0.31     0.15     0.45   | #below -3: 4 of 12; sum of negatives    -39.81
+  X_1+X_2 vs x_1+x_2      :   -12.93    -8.96    -4.86    -4.47    -1.65    -0.21     0.26     0.56   | #below -3: 4 of 12; sum of negatives    -33.09
+# mode eg, n = 24: 8 smallest log10 |eigenvalue - target|, and the sum of all negative ones
+  X_1 (E1) vs x_1         :   -84.81   -78.63   -72.81   -67.25   -61.88   -56.69   -51.66   -46.79   | #below -3: 19 of 24; sum of negatives   -762.96
+  X_2 (G1) vs x_2         :   -33.43   -28.32   -24.06   -20.26   -16.81   -13.65   -10.73    -8.06   | #below -3: 10 of 24; sum of negatives   -166.38
+  X_1+X_2 vs x_1+x_2      :   -26.60   -24.64   -20.38   -17.18   -14.90   -12.19    -9.42    -7.18   | #below -3: 10 of 24; sum of negatives   -143.55
+# mode eem, n = 24: 8 smallest log10 |eigenvalue - target|, and the sum of all negative ones
+  X_1 (E1) vs x_1         :   -84.81   -78.63   -72.81   -67.25   -61.88   -56.69   -51.66   -46.79   | #below -3: 19 of 24; sum of negatives   -762.96
+  X_2 (Em) vs x_2         :   -85.68   -79.50   -73.68   -68.12   -62.75   -57.56   -52.53   -47.66   | #below -3: 19 of 24; sum of negatives   -780.91
+  X_1+X_2 vs x_1+x_2      :   -72.27   -64.66   -61.15   -54.69   -51.21   -45.51   -42.02   -36.96   | #below -3: 18 of 24; sum of negatives   -603.92

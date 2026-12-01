@@ -1,0 +1,6 @@
+finite-place lower bound  liminf (log|Delta_N|/n^2 - (1/2)log 2) >= -2.29080955516
+real-place upper bound    limsup                                  <= -2.290939875
+gap (lower - upper), in units of n^2 : 0.00013032
+relative gap                         : 5.68881e-5
+in the R-metric of this report  R = (-log|Delta|)/(log denominators) ~ 1 + 5.69e-5
+odd-prime part 8609/4608 = 1.868272569 ; 2-adic part (505/4608) log 2 = 0.07596339544

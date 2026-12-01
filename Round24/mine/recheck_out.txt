@@ -1,0 +1,6 @@
+e + 1/e  n= 4 degree= 4 log10|lead|=    1.26 log10|p_n(target)|=    -3.14
+e + 1/e  n= 6 degree= 6 log10|lead|=    6.97 log10|p_n(target)|=    -8.92
+e + 1/e  n= 8 degree= 8 log10|lead|=   18.58 log10|p_n(target)|=   -17.39
+pi + e   n= 4 degree= 4 log10|lead|=    4.99 log10|p_n(target)|=     3.65
+pi + e   n= 6 degree= 6 log10|lead|=   16.66 log10|p_n(target)|=    10.07
+pi + e   n= 8 degree= 8 log10|lead|=   35.15 log10|p_n(target)|=    24.51

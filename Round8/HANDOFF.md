@@ -1,4 +1,4 @@
-# Hand-off v13: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v14: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250; no integer relation
@@ -83,7 +83,9 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Schneider–Lang with H as e^{ibez} = e^{iaz}e^{−ibπz} | rank 1: count 5/3 < 2 |
 | G_a × G_m × E^♮ with a CM curve; Tate curve at q = 1/e | parameter count computed (Round10/count.py): deficit +1.75 / +4 / +2 against +1 without the curve |
 | Stirling / Binet / Gamma reflection | heights e^{cN log N} against accuracy e^{−2πN} |
-| Stokes jump of Σ n! xⁿ, Gompertz, mixed E/Э functions | needs D ∩ E = Q̄ (open) |
+| Stokes jump of Σ n! xⁿ, Gompertz, mixed E/Э functions | needs a statement about (E·D) ∩ E (open) |
+| Catalan-type determinants (Sep 2026): two moment families with contact, entries in Q + Qθ, determinant = integer polynomial p_n(θ) | Δ_n ∝ det(θ − X_e − X_π): smallness geometric (−0.25 n²), denominator factorial (0.635 n² log10 n); p_64(θ) ≈ 10^3663; same code gives 10^(−2360) for e + 1/e (Round24/NOTES.md) |
+| Six-exponentials / Brownawell–Waldschmidt / exponential-matrix theorems | H creates no rank-deficient matrix (x_i·y_j) with entries in Q + Q·iπ, so these theorems never apply |
 | π = 6·Im Ein(m e^{iπ/6}) + O(e^{−0.87m}) | evaluation at the point m costs exp(c·m·log m) |
 | Confluent bivariate hypergeometric families, matrix fields | Ei-type periods appear instead of coupled forms |
 | Nesterenko at q = 1/e; iterated exponentials; Gaussian pivot | e enters as nome / infinite order / only products |
