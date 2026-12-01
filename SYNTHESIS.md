@@ -1,6 +1,6 @@
 # π + e: what is proved, what any proof must do, and where the cracks are
 
-Status after 19 rounds: `Irrational (π + e)` is NOT proved. This file collects everything that survived
+Status after 20 rounds: `Irrational (π + e)` is NOT proved. This file collects everything that survived
 verification, in the order a reader needs it. θ = π + e; H is the hypothesis θ = a/b.
 
 ## 1. Machine-checked theorems (Lean 4.33.1 + Mathlib, standard axioms, no sorry)
@@ -34,6 +34,7 @@ Each line is a consequence of H; none contradicts a known theorem. The right-han
 | π is a value of an E-function; its image under the Fischler–Rivoal morphism is a/b − e^z; √π is not a ratio of E-values | arXiv:2610.16603 |
 | e is a period-type (G-) value | π = 4·arctan 1 |
 | 1, e, π have exactly one relation; every other combination A·e + B·π is irrational | #3 above |
+| The continued fraction of π is eventually quasi-periodic with arithmetic-progression slots (Hurwitzian), starting near index 3b²; π has only O(log Q / log log Q) convergents below Q | Hurwitz's theorem; checked numerically on a/b − e for b ≤ 10 (Round 20) |
 
 Checked this round and found NOT to bite: six exponentials; the three Brownawell–Waldschmidt inequalities
 (dℓ ≥ 2(d+ℓ), dℓ ≥ d+2ℓ, dℓ ≥ d+ℓ; stated from memory) with the natural choices of x's and y's in the span of
@@ -62,6 +63,7 @@ shape dℓ/(d+ℓ), from memory) need about 36 exponentials for that, far more t
 | B. One explicit integer sequence q_k with q_k·θ mod 1 → an irrational limit, or small and non-zero | equivalent | an identity coupling e and π; none known besides e^{iπ} = −1 | Hermite–Padé couplings measured at exponent −0.6 … −1.0 |
 | C. Explicit q_k with q_k·e and q_k·π both near integers, errors on the same side | stronger (gives independence of 1, e, π) | π-approximations with error o(log Q / (Q log log Q)) at scales fixed by e's convergents | best explicit π-families reach about Q^(−0.16) (literature value, from memory) |
 | D. π is not a value of an E-function with rational coefficients (or: e is not a G-value) | stronger | a separation theorem between E-values and G-values, in one explicit case | Fischler–Rivoal's conjectures; no case proved |
+| F. The continued fraction of π is not Hurwitzian; or merely: π has more than C·log Q / log log Q convergents below Q, for every C | sufficient, about π alone, expected true | any statement about infinitely many partial quotients of π; today only N(Q) ≥ c·log log Q is provable | translates a/b − e with b = 157 look exactly like π through 13,000-digit denominators |
 | E. A recurrence with polynomial coefficients whose solutions approximate θ (Apéry-type) | equivalent if found | existence | large searches (ours and published) found none for mixed e, π constants |
 
 Honest reading: A and B are restatements with the hypothesis moved; C and D are harder problems that happen to
