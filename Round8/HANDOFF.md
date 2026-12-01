@@ -1,7 +1,8 @@
-# Hand-off v8: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v9: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
-Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250.
+Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250; no integer relation
+A·e + B·π + C = 0 with |A|,|B| ≤ 10^163 (Round19). Arb-certified, not Lean: b ≥ 10^100014. Read SYNTHESIS.md first.
 (v2 corrects v1: which sub-claims are equivalent to what, and the exact form of S1.)
 
 ## Open sub-claims (each finishes the proof through a compiled Lean theorem unless marked)
