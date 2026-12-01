@@ -1,4 +1,4 @@
-# Hand-off v2: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v3: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250.
@@ -14,7 +14,7 @@ S1. Factorial digits — EQUIVALENT to irrationality of θ.
     (`R8.irrational_pi_add_e_of_factorial_sharp`).
 S3. Small polynomials — EQUIVALENT to irrationality of θ.
     Integer polynomials W_k with |W_k(θ)|·b^(deg W_k) < 1 for the hypothetical b and top coefficient not divisible by b
-    (monic, or 0 < |top| < 10^250, always qualifies). Lean: `PiPlusE.irrational_of_small_polys` (Round7/LeadCoeff.lean).
+    (monic, or 0 < |top| < 10^250, always qualifies; a top coefficient 2B qualifies only if b does not divide 2B). Lean: `PiPlusE.irrational_of_small_polys` (Round7/LeadCoeff.lean).
 S2. Shifted denominators — STRONGER (needs Q-independence of 1, e, π).
     Integers N_k with N_k·π → Z and (N_k + 1)·e → Z. Lean: `R8.irrational_pi_add_e_of_shift`.
 S4. Low degree in e — SUFFICIENT only, not formalised.
@@ -22,6 +22,13 @@ S4. Low degree in e — SUFFICIENT only, not formalised.
     |P(e, θ)| smaller than (height · b^K)^(−D−ε), K = max deg C_i. The bar depends on the degree D in e only
     (Mahler's measure for e; at growing D it is D + c·D²·log(D+1)/log log H). D = 0 is S3.
     Pure-e Hermite–Padé forms sit exactly at this bar, so π must contribute an unbounded gain.
+
+S5. Positive measure (Round 11) — EQUIVALENT to irrationality of θ, not formalised.
+    θ − 1 = ∫ dν(t)/(1+t) with ν ≥ 0 on [0,1/4], rational moments (Round11/moments.py). β_j = t^j(1−4t)^(N−j),
+    γ_j = C(β_j) ∈ Q, w_j = ∫ β_j dν/(1+t) > 0. Claim: for infinitely many N there are nonnegative integers λ_j,
+    not all zero, with Σ λ_j γ_j ∈ Z and Σ λ_j w_j → 0. Then Σ λ_j w_j is a positive integer form in θ tending to 0.
+    Lattice search finds such λ for every N ≤ 32 (10^-14.5 at N = 32); an explicit family is missing.
+    Under H: b·γ_j ≡ b·w_j (mod 1), all tiny and positive, so no such λ exists below 1/b.
 
 Finite-precision numerics always "confirm" these and prove nothing: the hypothetical denominator exceeds 10^250
 and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
@@ -50,7 +57,9 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Nesterenko at q = 1/e; iterated exponentials; Gaussian pivot | e enters as nome / infinite order / only products |
 | 3-adic certificate (exp_3(3) ≡ 4 mod 9 not a cube) + truncation | non-vanishing was already free; denominators beat the error by 10^6000 at order 256 |
 | Artin–Hasse / Dwork exponentials | 3-integral, but the full denominator is unchanged and convergence at z = 1 is lost (Round10/ah.py) |
-| Explicit degree-0 family W = Σ(−1)^k A_k ρ^(k)/k! | |W(e+π)| ≥ 10^+2.8, growing with the degree (Round10/aniso.py) |
+| Explicit degree-0 family W = Σ(−1)^k A_k ρ^(k)/k! | with LLL-reduced (not proven optimal) approximations |W(e+π)| ≥ 10^+2.8, growing with the degree (Round10/aniso.py); a value below 10^(−250·deg) would be necessary, not sufficient |
+| Padé / Gauss quadrature for the positive measure ν; kernels t^n(1−4t)^n | +608 at order 16; cleared kernel +458 at n = 64 (ChatGPT Round 11) |
+| Quadratic congruence C(U²) ∈ Z in a small box | small-solution theorems reach modulus^(1/2) only; superseded by the linear form S5 |
 | "real zero ⇒ p-adic zero" comparison | false in the same system: cos(G(z)) + 1 is 0 over R and 2 over Q_3 at z = 1 |
 | Generating function of ⌈m!π⌉ | coefficientwise restatement of S1 |
 | Pattern mining of best forms, Jacobi–Perron digits | no structure visible (instrument weak) |
