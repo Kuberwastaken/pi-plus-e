@@ -1,4 +1,4 @@
-# Hand-off v6: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v7: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250.
@@ -46,10 +46,22 @@ S5. Free positive family — SUFFICIENT; fully machine-checked reduction (Round1
     DO NOT send more positive-polynomial constructions for this weight: they are equivalent to S6.
     Earlier forms (three arithmetic conditions, Round 12; single measure on [0,1/4], Round 11) are in the notes.
 
+S7. Two-kernel family — EQUIVALENT to irrationality of θ, both directions machine-checked (Round15/lift/TwoKernelLift.lean).
+    W = e^t(q + H + H') + 2q·t(1−t)²/(1+t²), q ∈ Z, H ∈ Z[t], H(1) = 0;  ∫₀¹ W = q(θ − 4) − H(0).
+    `TwoKernel.iff`: θ irrational ⟺ for every ε some (q, H) has 0 < W on (0,1) and W ≤ ε on [0,1].
+    `TwoKernel.exists_pos_small`: every pair (q, m) with q(θ−4) − m > 0 has such an H, sup W ≤ that value + η.
+    CONSEQUENCE: the certificate layer is complete and carries no information beyond the pair (q, m).
+    DO NOT send polynomial-certificate constructions of any kind: existence is settled and equivalent to the target.
+S8. Limit point — EQUIVALENT (Round8/R8.lean, Round15/limit/Limit.lean): an irrational limit of Y_kθ + Z_k; or
+    integer forms X e + Y π + Z → 0 with X − Y fixed nonzero (no sign condition); or |Λ|·(measure of e at b|X−Y|) → 0.
+    Lean also has `irrational_exp_one` and |N e − M| ≥ 1/((N+1)(N−1)!).
+
 Finite-precision numerics always "confirm" these and prove nothing: the hypothetical denominator exceeds 10^250
 and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 
 ## What a real crack would look like
+- An unconditional identity placing π, √π or another G-/Stokes constant in Frac(E), or a proof that the single phase
+  coefficient √π/2 of ∫₀¹e^{−t²}dt cannot be algebraic over Frac(E) with non-constant image (Round16_17/NOTES.md).
 - A representation of θ (or of a relation between e and π) that is NOT a direct sum of an e-part and a π-part.
   The only known coupling is e^{iπ} = −1; under H it reads e^{ie} = −e^{ia/b}, a value of exp at a transcendental point.
 - A handle on π modulo e-adapted integers (m!, or e's Padé denominators), or on e modulo π-adapted integers.
@@ -82,6 +94,10 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Even polynomials only (no ln 2 term) | no small certificates up to degree 96 (Round12/even_search2.py) |
 | Operators preserving the certificate lattice | F ↦ T·F with T(1)=T(i)=1, T′(i)=0 only adds trivial elements |
 | p-adic (Frobenius) structure of the single-measure moment denominators (ChatGPT R13) | verified, but the rational control (1+t)dν has the same first-layer cancellations; no denominators remain in S5 |
+| Explicit two-kernel / Hermite–Padé families with conditions at ±i (Round 15) | e-coefficient X and π-coefficient Y satisfy X/Y ≍ (p+q)!²/(p!q!) in every shape; free multipliers give all of Z³ (no structure); product family q_i(e)·Q_j(π) is S6 again |
+| e modulo π-adapted denominators (Hata, Salikhov, Zeilberger–Zudilin, t^{4n}(1−t)^{4n}) | denominators are geometric, largest factorial factor 1!–11!; provable ‖N e‖ bound 10^−560 against a needed 10^−102 at n = 60; with factorial structure it is S1 |
+| External archive highreading/e-plus-pi-open-research (Oct 2026) | audited: best constructions have exponent −0.83 and −0.997; direct-sum weight only; no formal proofs |
+| Fischler–Rivoal morphism Φ: E → exponential polynomials (arXiv:2610.16603; ChatGPT R16–17) | under H, π ∈ E with Φ(π) = r − e^z; a contradiction needs 'a phase coefficient algebraic over Frac(E) is Φ-constant' for √π, a case of the open E/G separation conjecture and stronger than the target; the quantitative Gaussian bound |4n·I_n² + e − c| ≥ C e^{−n} is equivalent to θ ≠ c |
 | Positive polynomial certificates against e^t + 4/(1+t²) (Rounds 11–13, Bernstein and free family) | classified in Round 14: equivalent to simultaneous approximation of (e, π); exponent ceiling 1/2; the measure is a direct sum and the halves never interact |
 | Same density argument for a single positive measure (ChatGPT's proposed next step) | predicted to give 'certificates exist ⟺ θ irrational', a completeness statement with no construction |
 | Carry algorithm for nonnegative weights; Rodrigues determinant annihilating the arctan part | best form 1.45; +1375 at order 20 (ChatGPT R13) |

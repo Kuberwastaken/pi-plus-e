@@ -1,0 +1,18 @@
+n    pi-P_n            ratio to 2*sqrt(pi)e^-n/sqrt(n)   xi_n(c) - (theta-c) + (pi-P_n)  [identity, any c]
+  1      0.91060751    0.69826581      -7.75e-121
+  2      0.27938263    0.82356605      -7.75e-121
+  5     0.009828014    0.92006444      0.0
+ 10    4.8658158e-5    0.95608291      -7.75e-121
+ 20    1.5956957e-9    0.97667434      0.0
+ 40   2.3524858e-18    0.98794176      0.0
+ 80   7.1093223e-36    0.99386368      -3.87e-121
+
+xi_n = (theta - c) - (pi - P_n) exactly.  So  |xi_n| >= C(c) e^-n for large n   <=>   theta != c.
+
+What an algebraic-independence measure would have to deliver (polynomial identity form):
+  R_n(X,Y) = Y*(c - 4nX^2)^n - 1 at X=I_n, Y=e^-n;  degree 2n+1, log-height ~ n*log(4nc)
+  under theta=c:  |R_n| ~ n*|xi_n|/e ~ e^-n * n^(1/2);   needed: lower bound e^(-n(1+o(1)))
+  n    deg   log10 height   log10 needed lower bound   log10 of a (deg^2 * log height)-type measure
+   10     21         23.7               -4.3                    -1.05e+04
+  100    201        337.0              -43.4                    -1.36e+07
+ 1000   2001       4370.0             -434.3                    -1.75e+10

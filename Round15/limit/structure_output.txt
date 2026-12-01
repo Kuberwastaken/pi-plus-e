@@ -1,0 +1,32 @@
+(a) Zeilberger-Zudilin forms: first m with ||m N e|| <= m*eps, against eps^(-1/2)
+  n=1 eps=1e-3.42  eps^-1/2=1e1.71  first failing m = 48
+  n=2 eps=1e-7.19  eps^-1/2=1e3.60  first failing m = 3167
+  n=3 eps=1e-7.33  eps^-1/2=1e3.66  first failing m = 5230
+  n=4 eps=1e-10.78  eps^-1/2=1e5.39  first failing m = 187376
+  n=5 eps=1e-13.77  eps^-1/2=1e6.89  first failing m = 4965444
+
+(b) rational lower bound  ||N e|| >= gcd(T!, N*A_T)/T! - N/(T*T!)   (T minimal with N/(T*T!) < eps/4)
+ fam n | log10 N  log10 eps | T  log10 T!  log10 gcd(T!,N)  log10 gcd(T!,N*A_T) | log10 LB   needed: log10 eps | deficit (orders) | actual log10 ||N e||
+ F1    5 |    15.9      0.7 |   18     15.8      8.8      8.8 |     -7.0       0.7 |      7.7 |  -0.46
+ F1   10 |    34.5      4.0 |   29     30.9     15.4     16.4 |    -14.6       4.0 |     18.6 |  -0.51
+ F1   20 |    76.3     15.6 |   48     61.1     32.6     32.6 |    -28.5      15.6 |     44.1 |  -0.54
+ F1   40 |   157.2     36.1 |   81    120.8     57.4     60.7 |    -60.1      36.1 |     96.2 |  -0.39
+ ZZ    5 |    44.9    -13.8 |   46     57.7     15.8     15.8 |    -41.9     -13.8 |     28.1 |  -0.52
+ ZZ   10 |    94.3    -22.1 |   79    117.0     29.2     30.5 |    -86.4     -22.1 |     64.3 |  -0.60
+ ZZ   20 |   190.1    -44.8 |  137    234.7     53.8     54.8 |   -179.9     -44.8 |    135.2 |  -1.14
+ ZZ   40 |   399.8    -68.9 |  240    468.6    103.1    105.0 |   -363.6     -68.9 |    294.7 |  -0.38
+ ZZ   60 |   601.0   -102.5 |  335    702.1    140.1    141.8 |   -560.3    -102.5 |    457.8 |  -1.11
+ Sal   5 |    70.5    -15.7 |   62     85.5     20.0     21.8 |    -63.7     -15.7 |     48.0 |  -0.95
+ Sal  10 |   145.3    -27.3 |  107    172.1     40.3     44.1 |   -128.0     -27.3 |    100.7 |  -2.63
+ Sal  20 |   294.0    -52.2 |  187    345.2     78.4     80.0 |   -265.1     -52.2 |    212.9 |  -0.53
+ Sal  30 |   443.2    -76.8 |  261    519.0    110.2    111.8 |   -407.2     -76.8 |    330.4 |  -0.34
+
+(c) factorial content: largest J with J! | N (primitive form), and with J! | N*2^s*3^s (free 2,3-power), s=10^6
+ F1 n=10: log10 N = 34.5; J0 = 8 (log10 J0! = 4.6); with free 2,3-powers J = 14 (log10 J! = 10.9)
+ F1 n=20: log10 N = 76.3; J0 = 8 (log10 J0! = 4.6); with free 2,3-powers J = 19 (log10 J! = 17.1)
+ F1 n=40: log10 N = 157.2; J0 = 8 (log10 J0! = 4.6); with free 2,3-powers J = 13 (log10 J! = 9.8)
+ F1 n=80: log10 N = 313.0; J0 = 11 (log10 J0! = 7.6); with free 2,3-powers J = 19 (log10 J! = 17.1)
+ ZZ n=10: log10 N = 94.3; J0 = 1 (log10 J0! = 0.0); with free 2,3-powers J = 14 (log10 J! = 10.9)
+ ZZ n=20: log10 N = 190.1; J0 = 1 (log10 J0! = 0.0); with free 2,3-powers J = 10 (log10 J! = 6.6)
+ ZZ n=40: log10 N = 399.8; J0 = 1 (log10 J0! = 0.0); with free 2,3-powers J = 19 (log10 J! = 17.1)
+ ZZ n=60: log10 N = 601.0; J0 = 1 (log10 J0! = 0.0); with free 2,3-powers J = 19 (log10 J! = 17.1)

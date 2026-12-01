@@ -1,0 +1,17 @@
+sigma_k (k=0..12): [3, 3, 5, 17, 47, 7, -383, 1189, 18171, -68949, -1290339, 6552281, 140907623]
+g^(k)(1), k=0..4 (with theta = pi+e): [1, -1, 1, -1 - 2*exp(-1), 1 + 8*exp(-1)]
+
+Columns: N | Taylor at 0: log10 T_N (forced divisor of q, theta-free part; in addition b | q), sup|g - T_N g|, log10(min q * err)
+         | Hermite (N-2 jets at 0, 3 jets at 1 = all the rational ones): same forced divisor at order N-3, sup error
+         | Bernstein B_N: no q makes q*g(k/N) integral (transcendental nodes); sup|g - B_N g|; degree needed for q*err < 1 at q = 1e250
+  N | log10 T_N log10 N! Taylor err log10 q*err |  Herm err log10 q*err |  Bern err   N*err
+  4 |      0.00     1.38   4.28e-01       -0.37 |  1.48e-02       -1.83 |  6.83e-02  0.2733
+  8 |      2.56     4.61   9.37e-02        1.53 |  3.97e-04       -2.92 |  3.53e-02  0.2825
+ 12 |      6.26     8.68   5.82e-02        5.02 |  6.23e-05       -0.80 |  2.38e-02  0.2862
+ 16 |     10.64    13.32   4.21e-02        9.26 |  1.73e-05        2.54 |  1.80e-02  0.2882
+ 24 |     20.75    23.79   2.70e-02       19.18 |  2.98e-06       11.26 |  1.21e-02  0.2902
+ 32 |     32.12    35.42   1.99e-02       30.42 |  8.77e-07       21.68 |  9.10e-03  0.2913
+ 48 |     57.44    61.09   1.30e-02       55.55 |  1.61e-07       45.69 |  6.09e-03  0.2924
+ 64 |     85.20    89.10   9.68e-03       83.18 |  4.88e-08       72.53 |  4.58e-03  0.2929
+
+endpoint defect (the only obstruction that survives rounding): K(0) in Z versus q*g(0) = q*(theta-3):  error >= dist(q*theta, Z).
