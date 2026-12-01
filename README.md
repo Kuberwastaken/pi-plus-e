@@ -93,3 +93,4 @@ Credits: Kuber Mehta, with Claude (Anthropic), 30 Nov 2026.
 * `Round7/NOTES.md` — literature sweep (searched 2026-12-01), pattern hunt on best forms (nothing found), lattice reformulation.
 * `Round8/` — independent review. `ERRATA.md` corrects Rounds 6-7 (baseline at fixed degree is η → d, not 1). `R8.lean`: b-free factorial criterion and the "shift" criterion. `HANDOFF.md`: the four equivalent open sub-claims and the list of dead routes.
 * `Round9/` — two outside proposals tested (3-adic certificate; CM group, generating function, wider E-function identity search): all negative. `Digits.lean`: exact factorial-digit criterion. `Round8/HANDOFF.md` is now v2 (equivalences corrected).
+* `Round10/` — the six outside directions taken to a number (zero-estimate count, Artin–Hasse, explicit anisotropic family, wider E-function identity search): all fail their first quantitative test. See `Round10/NOTES.md`.

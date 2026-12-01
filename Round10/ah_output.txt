@@ -1,0 +1,5 @@
+ N   v3(denominator)   log10(full denominator)   log10|e^{3/2} - partial sum|     [plain exp(3): log10 den, log10 err]
+   9     0                   3.7                    -0.23                 [    3.0,     -1.7]
+  27     0                  21.8                    -0.69                 [   21.5,    -16.1]
+  81     0                 101.7                    -1.16                 [  100.0,     -inf]
+ 243     0                 418.0                    -1.63                 [  417.7,     -inf]

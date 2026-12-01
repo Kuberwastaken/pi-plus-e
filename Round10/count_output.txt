@@ -1,0 +1,6 @@
+configuration                                                        deficit   at (a,b,c,t)
+G_a x G_m, points Z (H unused)                                       +1.00    (1.0, 0.0, None, 0.0)
+G_a x G_m, points Z + Z i pi (H makes them rational)                 +1.00    (1.5, 0.5, None, 0.0)
+G_a x G_m x E^nat (CM), 1 parameter, points Z                        +1.75    (1.5, 0.25, 0.25, 1.25)
+G_a x G_m x E^nat (CM), 2 parameters, product points rank 4          +4.00    (2.5, 1.5, 1.5, 1.5)
+G_a x G_m x Tate curve q=1/e (periods 1, 2 pi i), points Z + 2 pi i Z +2.00    (1.0, 0.0, 1.0, 1.0)

@@ -42,13 +42,15 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Lattice combinations landing in Z[e+π] | small polynomials exist by counting; excluding a common root a/b is the continued fraction of θ |
 | μ(π) = 2 machinery | needs exponent > 2 strictly; H predicts exactly 2 |
 | Schneider–Lang with H as e^{ibez} = e^{iaz}e^{−ibπz} | rank 1: count 5/3 < 2 |
-| G_a × G_m × E^♮ with a CM curve | factors do not couple; would need independence of e, π, Γ(1/4) |
+| G_a × G_m × E^♮ with a CM curve; Tate curve at q = 1/e | parameter count computed (Round10/count.py): deficit +1.75 / +4 / +2 against +1 without the curve |
 | Stirling / Binet / Gamma reflection | heights e^{cN log N} against accuracy e^{−2πN} |
 | Stokes jump of Σ n! xⁿ, Gompertz, mixed E/Э functions | needs D ∩ E = Q̄ (open) |
 | π = 6·Im Ein(m e^{iπ/6}) + O(e^{−0.87m}) | evaluation at the point m costs exp(c·m·log m) |
 | Confluent bivariate hypergeometric families, matrix fields | Ei-type periods appear instead of coupled forms |
 | Nesterenko at q = 1/e; iterated exponentials; Gaussian pivot | e enters as nome / infinite order / only products |
 | 3-adic certificate (exp_3(3) ≡ 4 mod 9 not a cube) + truncation | non-vanishing was already free; denominators beat the error by 10^6000 at order 256 |
+| Artin–Hasse / Dwork exponentials | 3-integral, but the full denominator is unchanged and convergence at z = 1 is lost (Round10/ah.py) |
+| Explicit degree-0 family W = Σ(−1)^k A_k ρ^(k)/k! | |W(e+π)| ≥ 10^+2.8, growing with the degree (Round10/aniso.py) |
 | "real zero ⇒ p-adic zero" comparison | false in the same system: cos(G(z)) + 1 is 0 over R and 2 over Q_3 at z = 1 |
 | Generating function of ⌈m!π⌉ | coefficientwise restatement of S1 |
 | Pattern mining of best forms, Jacobi–Perron digits | no structure visible (instrument weak) |

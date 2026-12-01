@@ -1,0 +1,3 @@
+independent E-values kept: 34 (rational and Gaussian points; orders 1-3)
+lattice dim 102; chance height ~ 10^15.9; shortest found 10^16.1 -> no relation
+control (pi := 22/7 - e): shortest height 22
