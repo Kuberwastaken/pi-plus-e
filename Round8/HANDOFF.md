@@ -1,4 +1,4 @@
-# Hand-off v14: Irrational (π + e) — what is needed, stated for a reader with no context
+# Hand-off v15: Irrational (π + e) — what is needed, stated for a reader with no context
 
 Goal: a Lean 4 + Mathlib proof of `Irrational (Real.pi + Real.exp 1)`. Open problem. Nothing below proves it.
 Write θ = π + e and H for the hypothesis θ = a/b in lowest terms. Lean-proved: H ⇒ b > 10^250; no integer relation
@@ -86,6 +86,8 @@ and is unbounded. What is missing is an EXPLICIT infinite family with proofs.
 | Stokes jump of Σ n! xⁿ, Gompertz, mixed E/Э functions | needs a statement about (E·D) ∩ E (open) |
 | Catalan-type determinants (Sep 2026): two moment families with contact, entries in Q + Qθ, determinant = integer polynomial p_n(θ) | Δ_n ∝ det(θ − X_e − X_π): smallness geometric (−0.25 n²), denominator factorial (0.635 n² log10 n); p_64(θ) ≈ 10^3663; same code gives 10^(−2360) for e + 1/e (Round24/NOTES.md) |
 | Six-exponentials / Brownawell–Waldschmidt / exponential-matrix theorems | H creates no rank-deficient matrix (x_i·y_j) with entries in Q + Q·iπ, so these theorems never apply |
+| Factorial-rate continued fractions for a π-linear constant (crack A) | 7.96·10⁸ scanned, 0 hits on 58 π-type constants, 1,339 hits on E-world controls (Round25) |
+| Gelfond–Lang auxiliary function for z, e^z, e^{2πiz} on the integers over K = Q(i, π) (all values and derivatives lie in K under H) | N·T zeros against degree × height ≳ N²·log N: one logarithm short with an optimal measure, more with known ones (Round25/NOTES.md §4) |
 | π = 6·Im Ein(m e^{iπ/6}) + O(e^{−0.87m}) | evaluation at the point m costs exp(c·m·log m) |
 | Confluent bivariate hypergeometric families, matrix fields | Ei-type periods appear instead of coupled forms |
 | Nesterenko at q = 1/e; iterated exponentials; Gaussian pivot | e enters as nome / infinite order / only products |

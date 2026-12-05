@@ -1,0 +1,7 @@
+da=1 Ra=40 db=1 Rb=40 part 0: tested 10627200, converged 9953090
+da=2 Ra=9 db=3 Rb=7 part 0: tested 82264000, converged 77574770
+da=2 Ra=14 db=2 Rb=12 part 0: tested 91978488, converged 87327053
+da=3 Ra=3 db=5 Rb=3 part 0: tested 60588720, converged 55520766
+da=3 Ra=5 db=4 Rb=3 part 0: tested 55930368, converged 50598377
+da=3 Ra=6 db=3 Rb=5 part 0: tested 96492240, converged 89293837
+done
