@@ -1,0 +1,2 @@
+part 0/2: tested 16284, failures 0, no relation 16184, pi-free relations 100, relations with pi or sqrt(pi) 0
+part 1/2: tested 16284, failures 2, no relation 16178, pi-free relations 104, relations with pi or sqrt(pi) 0

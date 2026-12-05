@@ -19,6 +19,7 @@ verification, in the order a reader needs it. θ = π + e; H is the hypothesis �
 | 10 | At least one of π + e, π − e is irrational | PiPlusE/Basic.lean |
 | 12 | Zero–one law: 1, e, π are Q-independent ⟺ for every B ≥ 1, B·Q_n·π is ≥ 1/(8n+8) from Z infinitely often; Padé recurrence; e irrational | Round22/ZeroOne.lean |
 | 13 | Given Nesterenko's theorem as a hypothesis: any Q-linear relation among 1, e, π makes e^e transcendental. Given Gelfond's: π/e ∈ Q ⇒ e^e transcendental; π·e ∈ Q ⇒ e^(1/e) transcendental | Round22/Dichotomy.lean |
+| 17 | **Unconditional:** rational relations between π and Q[e] form a space of dimension ≤ 1 modulo constants; at most one pair (β, m) has β·π + e^m rational | Round26/OneDim.lean |
 | 16 | Given Baker's theorem as a hypothesis: a relation among 1, e, π makes e^(β·e) transcendental for every nonzero algebraic β; π + e and e + log α are never both rational | Round25/BakerDichotomy.lean |
 | 15 | **Unconditional:** e is transcendental (Hermite); π + e or π·e is irrational, indeed transcendental; at most one f ∈ Q[X] modulo constants has π + f(e) rational | Round23/Hermite.lean |
 | 14 | Given Nesterenko's theorem as a hypothesis: any Q-linear relation among 1, e, π makes e^e transcendental over Q(e) (so e, e^e algebraically independent); anything transcendental over Q(π, e^π) becomes transcendental over Q(e, e^e) (so e, e^e, Γ(1/4) independent) | Round23/AlgIndep.lean |

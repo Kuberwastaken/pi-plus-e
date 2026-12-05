@@ -1,0 +1,92 @@
+5020 E-values to test against ['1', 'e', '1/e', 'cos1', 'sin1', 'pi*1', 'pi*e', 'pi*1/e', 'pi*cos1', 'pi*sin1']
+elementary control: 1F1(1;2;1) {'1': 1, 'e': -1, 'M': 1}
+elementary control: 1F1(1;2;-1) {'1': -1, '1/e': 1, 'M': 1}
+elementary control: 1F1(1;3;1) {'1': 4, 'e': -2, 'M': 1}
+elementary control: 1F1(1;3;-1) {'1/e': -2, 'M': 1}
+elementary control: 1F1(7/6;1/6;1) {'e': -7, 'M': 1}
+elementary control: 1F1(7/6;1/6;-1) {'1/e': 5, 'M': 1}
+elementary control: 1F1(6/5;1/5;1) {'e': -6, 'M': 1}
+elementary control: 1F1(6/5;1/5;-1) {'1/e': 4, 'M': 1}
+elementary control: 1F1(5/4;1/4;1) {'e': -5, 'M': 1}
+elementary control: 1F1(5/4;1/4;-1) {'1/e': 3, 'M': 1}
+elementary control: 1F1(4/3;1/3;1) {'e': -4, 'M': 1}
+elementary control: 1F1(4/3;1/3;-1) {'1/e': 2, 'M': 1}
+elementary control: 1F1(7/5;2/5;1) {'e': -7, 'M': 2}
+elementary control: 1F1(7/5;2/5;-1) {'1/e': 3, 'M': 2}
+elementary control: 1F1(3/2;1/2;1) {'e': -3, 'M': 1}
+elementary control: 1F1(3/2;1/2;-1) {'1/e': 1, 'M': 1}
+elementary control: 1F1(8/5;3/5;1) {'e': 8, 'M': -3}
+elementary control: 1F1(8/5;3/5;-1) {'1/e': 2, 'M': 3}
+elementary control: 1F1(5/3;2/3;1) {'e': -5, 'M': 2}
+elementary control: 1F1(5/3;2/3;-1) {'1/e': 1, 'M': 2}
+elementary control: 1F1(7/4;3/4;1) {'e': -7, 'M': 3}
+elementary control: 1F1(7/4;3/4;-1) {'1/e': -1, 'M': -3}
+elementary control: 1F1(9/5;4/5;1) {'e': 9, 'M': -4}
+elementary control: 1F1(9/5;4/5;-1) {'1/e': 1, 'M': 4}
+elementary control: 1F1(11/6;5/6;1) {'e': -11, 'M': 5}
+elementary control: 1F1(11/6;5/6;-1) {'1/e': 1, 'M': 5}
+elementary control: 1F1(2;1;1) {'e': -2, 'M': 1}
+elementary control: 1F1(2;3;1) {'1': -2, 'M': 1}
+elementary control: 1F1(2;3;-1) {'1': -2, '1/e': 4, 'M': 1}
+elementary control: 0F1(;1/2;1/4) {'e': -1, '1/e': -1, 'M': 2}
+elementary control: 0F1(;1/2;-1/4) {'cos1': -1, 'M': 1}
+elementary control: 0F1(;3/2;1/4) {'e': 1, '1/e': -1, 'M': -2}
+elementary control: 0F1(;3/2;-1/4) {'sin1': -1, 'M': 1}
+elementary control: 0F1(;5/2;1/4) {'1/e': -3, 'M': 1}
+elementary control: 0F1(;5/2;-1/4) {'cos1': 3, 'sin1': -3, 'M': 1}
+elementary control: 1F2(1;1/2,2;1/4) {'1': -2, '1/e': 2, 'M': 1}
+elementary control: 1F2(1;1/2,2;-1/4) {'1': 2, 'cos1': -2, 'sin1': -2, 'M': 1}
+elementary control: 1F2(1;3/2,2;1/4) {'1': 2, 'e': -1, '1/e': -1, 'M': 1}
+elementary control: 1F2(1;3/2,2;-1/4) {'1': -2, 'cos1': 2, 'M': 1}
+elementary control: 1F2(5/4;1/4,1/2;1/4) {'e': 3, '1/e': -1, 'M': -2}
+elementary control: 1F2(5/4;1/4,1/2;-1/4) {'cos1': -1, 'sin1': 2, 'M': 1}
+elementary control: 1F2(5/4;1/4,3/2;1/4) {'e': -1, '1/e': -3, 'M': 2}
+elementary control: 1F2(5/4;1/4,3/2;-1/4) {'cos1': -2, 'sin1': 1, 'M': 1}
+elementary control: 1F2(4/3;1/3,1/2;1/4) {'e': -5, '1/e': 1, 'M': 4}
+elementary control: 1F2(4/3;1/3,1/2;-1/4) {'cos1': 2, 'sin1': -3, 'M': -2}
+elementary control: 1F2(4/3;1/3,3/2;1/4) {'e': 1, '1/e': 2, 'M': -2}
+elementary control: 1F2(4/3;1/3,3/2;-1/4) {'cos1': 3, 'sin1': -1, 'M': -2}
+elementary control: 1F2(3/2;1/2,1/2;1/4) {'e': -1, 'M': 1}
+elementary control: 1F2(3/2;1/2,1/2;-1/4) {'cos1': -1, 'sin1': 1, 'M': 1}
+elementary control: 1F2(5/3;1/2,2/3;1/4) {'e': 7, '1/e': 1, 'M': -8}
+elementary control: 1F2(5/3;1/2,2/3;-1/4) {'cos1': 4, 'sin1': -3, 'M': -4}
+elementary control: 1F2(5/3;2/3,3/2;1/4) {'e': -2, '1/e': -1, 'M': 4}
+elementary control: 1F2(5/3;2/3,3/2;-1/4) {'cos1': -3, 'sin1': -1, 'M': 4}
+elementary control: 1F2(7/4;1/2,3/4;1/4) {'e': 5, '1/e': 1, 'M': -6}
+elementary control: 1F2(7/4;1/2,3/4;-1/4) {'cos1': -3, 'sin1': 2, 'M': 3}
+elementary control: 1F2(7/4;3/4,3/2;1/4) {'e': -3, '1/e': -1, 'M': 6}
+elementary control: 1F2(7/4;3/4,3/2;-1/4) {'cos1': 2, 'sin1': 1, 'M': -3}
+elementary control: 1F2(2;1/2,1;1/4) {'e': 3, '1/e': 1, 'M': -4}
+elementary control: 1F2(2;1/2,1;-1/4) {'cos1': 2, 'sin1': -1, 'M': -2}
+elementary control: 1F2(2;1,3/2;1/4) {'e': -1, 'M': 2}
+elementary control: 1F2(2;1,3/2;-1/4) {'cos1': 1, 'sin1': 1, 'M': -2}
+elementary control: 2F2(1,4/3;1/3,1/3;-1) {'1': 2, 'M': 1}
+elementary control: 2F2(1,4/3;1/3,2;1) {'1': -2, 'e': -1, 'M': 1}
+elementary control: 2F2(1,4/3;1/3,2;-1) {'1': 2, '1/e': -5, 'M': 1}
+elementary control: 2F2(1,3/2;1/2,1/2;-1) {'1': 1, 'M': 1}
+elementary control: 2F2(1,3/2;1/2,2;1) {'1': -1, 'e': -1, 'M': 1}
+elementary control: 2F2(1,3/2;1/2,2;-1) {'1': 1, '1/e': -3, 'M': 1}
+elementary control: 2F2(1,5/3;2/3,2/3;-1) {'1': 1, 'M': 2}
+elementary control: 2F2(1,5/3;2/3,2;1) {'1': 1, 'e': 2, 'M': -2}
+elementary control: 2F2(1,5/3;2/3,2;-1) {'1': 1, '1/e': -4, 'M': 2}
+elementary control: 2F2(4/3,4/3;1/3,1/3;1) {'e': -25, 'M': 1}
+elementary control: 2F2(4/3,4/3;1/3,1/3;-1) {'1/e': 5, 'M': 1}
+elementary control: 2F2(4/3,3/2;1/3,1/2;1) {'e': -18, 'M': 1}
+elementary control: 2F2(4/3,3/2;1/3,1/2;-1) {'1/e': 4, 'M': 1}
+elementary control: 2F2(4/3,5/3;1/3,2/3;1) {'e': -29, 'M': 2}
+elementary control: 2F2(4/3,5/3;1/3,2/3;-1) {'1/e': 7, 'M': 2}
+elementary control: 2F2(4/3,2;1/3,1;1) {'e': -11, 'M': 1}
+elementary control: 2F2(4/3,2;1/3,1;-1) {'1/e': 3, 'M': 1}
+elementary control: 2F2(3/2,3/2;1/2,1/2;1) {'e': -13, 'M': 1}
+elementary control: 2F2(3/2,3/2;1/2,1/2;-1) {'1/e': 3, 'M': 1}
+elementary control: 2F2(3/2,5/3;1/2,2/3;1) {'e': -21, 'M': 2}
+elementary control: 2F2(3/2,5/3;1/2,2/3;-1) {'1/e': 5, 'M': 2}
+elementary control: 2F2(3/2,2;1/2,1;1) {'e': -8, 'M': 1}
+elementary control: 2F2(3/2,2;1/2,1;-1) {'1/e': 2, 'M': 1}
+elementary control: 2F2(5/3,5/3;2/3,2/3;1) {'e': -17, 'M': 2}
+elementary control: 2F2(5/3,5/3;2/3,2/3;-1) {'1/e': 2, 'M': 1}
+elementary control: 2F2(5/3,2;2/3,1;1) {'e': -13, 'M': 2}
+elementary control: 2F2(5/3,2;2/3,1;-1) {'1/e': 3, 'M': 2}
+elementary control: 2F2(2,2;1,1;1) {'e': -5, 'M': 1}
+elementary control: 2F2(2,2;1,1;-1) {'1/e': 1, 'M': 1}
+part 0/1: evaluation failures 1; no relation 4929, elementary (pi-free) relations 90, relations involving pi 0
