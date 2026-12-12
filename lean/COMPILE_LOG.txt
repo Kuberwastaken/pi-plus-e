@@ -1,0 +1,157 @@
+Compile log, 13 Dec 2026. Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Command per file: lake env lean <file>   (exit 0 = no errors). Linter warnings are omitted; axiom reports are kept.
+Five files carry no '#print axioms' lines of their own; their axioms were checked on a temporary copy with the lines appended (last section).
+
+=== lean/Criteria/R2_Determinant.lean  (exit 0)
+=== lean/Criteria/M2_SeqDet.lean  (exit 0)
+=== lean/Criteria/LeadCoeff.lean  (exit 0)
+'PiPlusE.den_dvd_lead_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.irrational_of_small_polys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.irrational_of_monic_small_polys' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/PositiveKernel/TwoKernel.lean  (exit 0)
+'TwoKernel.integral_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKernel.irrational_pi_add_e_of_two_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Criteria/Digits.lean  (exit 0)
+'R9.digit_of_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R9.irrational_pi_add_e_of_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Transcendence/Dichotomy.lean  (exit 0)
+'Dichotomy.transcendental_exp_exp_of_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dichotomy.irrational_or_transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dichotomy.transcendental_exp_exp_of_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dichotomy.transcendental_exp_inv_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/PositiveKernel/SameSide.lean  (exit 0)
+'R15Explicit.irrational_pi_add_e_of_same_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15Explicit.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Transcendence/AlgIndep.lean  (exit 0)
+'AlgIndep.transcendental_over_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgIndep.irrational_or_algIndep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgIndep.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Transcendence/Hermite.lean  (exit 0)
+'Hermite.transcendental_exp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hermite.irrational_add_or_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hermite.transcendental_add_or_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hermite.unique_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/PositiveKernel/Cone.lean  (exit 0)
+'FreeFamily.integral_free_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeFamily.irrational_combo_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeFamily.consequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trivial.trivial_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndState.irrational_pi_add_e_of_fract' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Pade/M5_GapQuarter.lean  (exit 0)
+'lattice_of_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gap_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'xstar_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'quarter_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Pade/ZeroOne.lean  (exit 0)
+'Pade.rec_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pade.rec_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pade.irrational_exp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pade.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pade.linIndep_iff_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pade.irrational_pi_add_e_of_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/PiPlusE/Basic.lean  (exit 0)
+=== lean/Transcendence/OneDim.lean  (exit 0)
+'OneDim.relation_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneDim.at_most_one_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Criteria/M3_Reflection.lean  (exit 0)
+=== lean/Criteria/R8.lean  (exit 0)
+'R8.irrational_of_tendsto_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R8.irrational_pi_add_e_of_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R8.irrational_pi_add_e_of_factorial_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Transcendence/BakerDichotomy.lean  (exit 0)
+'BakerDichotomy.not_both_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BakerDichotomy.transcendental_exp_mul_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BakerDichotomy.irrational_or_all_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BakerDichotomy.irrational_or_exp_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Criteria/R1_HermitePade.lean  (exit 0)
+'R1.den_dvd_eventually_of_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1.not_hdiv_of_factorial_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R1.irrational_pi_add_e_of_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Criteria/R4_SameSign.lean  (exit 0)
+'R4.irrational_pi_add_e_of_same_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R4.irrational_pi_add_e_of_coprime_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Transcendence/R5_Liouville.lean  (exit 0)
+=== lean/Pade/Pade.lean  (exit 0)
+'Pade.exp_one_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pade.pi_inherits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pade.irrational_pi_add_e_of_pade' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Criteria/Limit.lean  (exit 0)
+'R15.irrational_pi_add_e_of_limit_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_pi_add_e_of_forms_fixed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_pi_add_e_of_forms_minus_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.exp_one_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.exp_one_measure'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_exp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_pi_add_e_of_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_pi_add_e_of_forms_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_pi_add_e_of_forms_bounded_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_pi_add_e_of_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R15.irrational_pi_add_e_of_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Pade/R3_Rigidity.lean  (exit 0)
+'forward_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rigid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'irrational_pi_add_e_of_no_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rigid_pi_iff_dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/PositiveKernel/PositiveKernel.lean  (exit 0)
+'PosKernel.irrational_of_pos_small_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PosKernel.integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PosKernel.irrational_pi_add_e_of_kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PosKernel.irrational_pi_add_e_of_bernstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PosKernel.form_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PosKernel.irrational_pi_add_e_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PosKernel.certified_form_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeFamily.integral_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeFamily.irrational_pi_add_e_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/PositiveKernel/TwoKernelLift.lean  (exit 0)
+'TwoKernel.exists_int_poly_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKernel.exists_int_poly_C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKernel.small_of_irrational_of_lifting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKernel.exists_pos_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoKernel.iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Bounds/HeightIndep_500.lean  (exit 0)
+'PiPlusE.exceptional_slope_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.exceptional_slope_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.no_relation_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.combo_not_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== lean/Bridge/FromAlgebraicIndependence.lean  (exit 0)
+'Bridge.irrational_pi_add_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.irrational_pi_mul_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.irrational_pi_sub_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Axiom check on temporary copies (M2_SeqDet, M3_Reflection, R2_Determinant, R5_Liouville, PiPlusE/Basic)
+'SeqDet.B_ss' does not depend on any axioms
+'SeqDet.A_ss' does not depend on any axioms
+'SeqDet.B_pos_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeqDet.B_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeqDet.wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeqDet.B_odd' depends on axioms: [propext, Quot.sound]
+'SeqDet.consecutive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeqDet.pair_integer_of_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M3.irrational_add_of_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M3.irrational_pi_add_e_of_signSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M3.signSym_of_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M3.pi_not_mem_Qe_of_signSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'r2_exp_nat_of_pi_add_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'r2_gap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'r2_log_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.Mx_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.exp_one_not_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.irrational_exp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.irrational_pi_add_e_or_pi_mul_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.irrational_pi_add_e_or_pi_div_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.irrational_pi_add_e_or_pi_add_inv_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R5Wild.irrational_pi_add_e_or_sq_add_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.farey_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.irrational_of_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.irrational_pi_add_e_of_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.irrational_pi_add_e_of_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.factorial_mul_exp_one_near_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.irrational_pi_add_e_of_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.irrational_pi_add_e_or_pi_sub_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.den_ge_d20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.den_ge_d40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.den_ge_d60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.den_ge_d100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.den_ge_d200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PiPlusE.den_ge_d500' depends on axioms: [propext, Classical.choice, Quot.sound]
