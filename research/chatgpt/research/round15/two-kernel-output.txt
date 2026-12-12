@@ -1,0 +1,8 @@
+q=4 m=7 delta≈0.43949793 shape=12 fit=40
+  degree=46 min lower Bernstein=0.02083333 upper bound=1.510699 certified=True
+q=28 m=52 delta≈0.076485497 shape=24 fit=60
+  degree=66 min lower Bernstein=0.02941176 upper bound=0.2323504 certified=True
+q=64 m=119 delta≈0.031966851 shape=36 fit=80
+  degree=86 min lower Bernstein=0.01136364 upper bound=0.1622951 certified=True
+q=264 m=491 delta≈0.0068632609 shape=70 fit=100
+  degree=106 min lower Bernstein=0.001804236 upper bound=0.1111111 certified=True

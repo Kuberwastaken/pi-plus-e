@@ -1,0 +1,30 @@
+r=3/1 period=1 gcd spectrum=[1] mean(g^4)=1 digit-square coefficient=4/3
+ J=  50 ratio=0.970764000  exact sum=161794
+ J= 200 ratio=0.992549438  exact sum=10587194
+ J=1000 ratio=0.998501995  exact sum=1331335994
+ J=3000 ratio=0.999500222  exact sum=35982007994
+r=7/2 period=4 gcd spectrum=[1] mean(g^4)=1 digit-square coefficient=1/12
+ J=  50 ratio=0.919104000  exact sum=9574
+ J= 200 ratio=0.972448500  exact sum=648299
+ J=1000 ratio=0.994097988  exact sum=82841499
+ J=3000 ratio=0.998010888  exact sum=2245524499
+r=10/3 period=18 gcd spectrum=[1] mean(g^4)=1 digit-square coefficient=4/243
+ J=  50 ratio=3.346110000  exact sum=6885
+ J= 200 ratio=1.091525625  exact sum=143740
+ J=1000 ratio=0.992906930  exact sum=16344147
+ J=3000 ratio=0.996214106  exact sum=442761825
+r=13/4 period=16 gcd spectrum=[1] mean(g^4)=1 digit-square coefficient=1/192
+ J=  50 ratio=10.999296000  exact sum=7161
+ J= 200 ratio=1.534656000  exact sum=63944
+ J=1000 ratio=0.997410048  exact sum=5194844
+ J=3000 ratio=0.993046002  exact sum=139647094
+r=17/5 period=50 gcd spectrum=[1] mean(g^4)=1 digit-square coefficient=4/1875
+ J=  50 ratio=67.593750000  exact sum=18025
+ J= 200 ratio=4.967167969  exact sum=84773
+ J=1000 ratio=1.128107344  exact sum=2406629
+ J=3000 ratio=1.005890087  exact sum=57939269
+r=29/7 period=98 gcd spectrum=[1, 7, 49] mean(g^4)=1651207/7 digit-square coefficient=6604828/50421
+ J=  50 ratio=0.707190186  exact sum=11579673
+ J= 200 ratio=0.932858453  exact sum=977587851
+ J=1000 ratio=0.941005904  exact sum=123265745321
+ J=3000 ratio=0.989021271  exact sum=3497997171547

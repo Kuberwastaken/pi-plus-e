@@ -1,0 +1,16 @@
+# Lean / Lake
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

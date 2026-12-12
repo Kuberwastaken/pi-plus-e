@@ -1,0 +1,14 @@
+identity                                   x=0.7        x=1          x=2.5   (residuals)
+4x(I+T)^2 - pi                             -4.59e-41          0.0          0.0
+2xI' - (e^-x - I)                                0.0          0.0     5.74e-42
+2xD' - ((2x-1)D - 1)                             0.0          0.0          0.0
+D - (1/2)∫e^-xs/sqrt(1+s)                        0.0          0.0          0.0
+xD^2 - (1/2)∫e^-xs/((s+2)sqrt(1+s))         5.74e-42          0.0     1.43e-42
+M_r - e^2x(pi-r+e^x), r=5.86                     0.0    -1.02e-40          0.0
+
+Operator  (x-1)y'' + (7-5x)y' + (6x-11)y :
+  L[e^{2x}/(x-1)] = 0
+  L[e^{3x}/(x-1)] = 0
+  L[TWIN (e^{3x} - e*e^{2x})/(x-1)] = 0
+  twin is holomorphic at 1: limit = exp(3)   (unconditional: no hypothesis on pi)
+  indicial exponents at x=1: 0 and -1  -> one holomorphic solution, one pole; not an E-operator, and no contradiction arises.

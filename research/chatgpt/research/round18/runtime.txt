@@ -1,0 +1,14 @@
+Toolchain probes
+pi-plus-e/lean-toolchain
+https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-linux.tar.zst
+curl: (6) Could not resolve host: releases.lean-lang.org
+https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+curl: (6) Could not resolve host: github.com
+https://sourceforge.net/projects/lean-4.mirror/files/v4.36.0/
+curl: (6) Could not resolve host: sourceforge.net
+https://lean.math.hhu.de/
+curl: (6) Could not resolve host: lean.math.hhu.de
+Pinned runtime probe
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: releases.lean-lang.org

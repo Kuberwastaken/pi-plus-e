@@ -1,0 +1,7 @@
+(A) v3 of partial sums of G at z=1 (3-adic limit should be 0): [8, 15, 24, 44, 84, 123]
+    exp_3(3) partial sums mod 9: [4, 4, 4, 4, 4]  cubes mod 9: {0,1,8}
+(B) K(z)=cos(G(z))+1 at z=1:  (order, REAL partial sum -> 0, v3(partial sum - 2) -> infinity)
+    (20, 0.43365330276201763, 24)
+    (40, 0.003703939990498121, 42)
+    (80, 1.0273751033784846e-07, 86)
+    (120, 1.882025379984635e-12, 123)

@@ -1,0 +1,84 @@
+# π + e: what is proved, what any proof must do, and where the cracks are
+
+Status after 19 rounds: `Irrational (π + e)` is NOT proved. This file collects everything that survived
+verification, in the order a reader needs it. θ = π + e; H is the hypothesis θ = a/b.
+
+## 1. Machine-checked theorems (Lean 4.33.1 + Mathlib, standard axioms, no sorry)
+
+| # | Statement | File |
+|---|---|---|
+| 1 | H ⇒ b > 10^250 | PiPlusE/Basic.lean |
+| 2 | **No integer relation A·e + B·π + C = 0 with \|A\|, \|B\| ≤ 10^163** other than 0 (new, Round 19) | Round19/HeightIndep_500.lean |
+| 3 | At most one rational s has e + s·π rational; if it exists, max(\|num s\|, den s)·den(e + sπ) > 10^163 (new) | same |
+| 4 | θ irrational ⟺ the factorial digits of π are not eventually n − 2 | Round9/Digits.lean |
+| 5 | θ irrational ⟺ arbitrarily small positive two-kernel certificates exist (`TwoKernel.iff`) | Round15/lift/TwoKernelLift.lean |
+| 6 | Positive single-kernel certificates ⇒ A·e + B·π irrational for every integer pair in a cone | Round14/Cone.lean |
+| 7 | Free family: ∫₀¹ P·(e^t + 4/(1+t²)) = q(π+e) − integer with no side condition | Round13/PositiveKernel.lean |
+| 8 | Limit-point, fixed-gap and measure criteria; e irrational; \|N·e − M\| ≥ 1/((N+1)(N−1)!) | Round15/limit/Limit.lean |
+| 9 | Leading-coefficient criterion for small integer polynomials at θ | Round7/LeadCoeff.lean |
+| 10 | At least one of π + e, π − e is irrational | PiPlusE/Basic.lean |
+
+Certified but not in Lean (Arb ball arithmetic, 200,000 digits, Round19/frontier.py): H ⇒ b ≥ 10^100014.
+
+## 2. What the world looks like if π + e is rational
+
+Each line is a consequence of H; none contradicts a known theorem. The right-hand column says what was used.
+
+| Consequence of H | Uses |
+|---|---|
+| The factorial digits of π equal n − 2 for all n > b | series for e |
+| π has irrationality exponent exactly 2 (known unconditionally: ≤ 7.11) | e's measure |
+| e^e = e^{a/b}·e^{−π}, so e and e^e are algebraically independent, and e^e is transcendental | Nesterenko (π, e^π independent) |
+| e^{π²} is transcendental | Brownawell–Waldschmidt (two of π, e, e^{π²} are independent) |
+| e^{i·b·e} = ±e^{i·a}: the E-function e^{ibz} takes the same value up to sign at z = e and z = a/b | e^{iπ} = −1 |
+| π is a value of an E-function; its image under the Fischler–Rivoal morphism is a/b − e^z; √π is not a ratio of E-values | arXiv:2610.16603 |
+| e is a period-type (G-) value | π = 4·arctan 1 |
+| 1, e, π have exactly one relation; every other combination A·e + B·π is irrational | #3 above |
+
+Checked this round and found NOT to bite: six exponentials; the three Brownawell–Waldschmidt inequalities
+(dℓ ≥ 2(d+ℓ), dℓ ≥ d+2ℓ, dℓ ≥ d+ℓ; stated from memory) with the natural choices of x's and y's in the span of
+1, i, e, π; Schneider–Lang over Q(e, e^{ia}). This was done by hand, not by exhaustive search. Reason in every case: H is a LINEAR relation between a logarithm (π) and an exponential (e). It
+creates no new number whose exponential is algebraic, and the theorems guarantee transcendence degree 2 where
+H leaves degree 2 available. A contradiction needs a guaranteed degree 3; the known large-degree bounds (of the
+shape dℓ/(d+ℓ), from memory) need about 36 exponentials for that, far more than H can keep inside a small field.
+
+## 3. Four tests any proposed proof must pass
+
+1. **Certificates are complete and empty.** By #5 a positivity certificate exists for every true inequality
+   q·θ > m. Studying which polynomials exist cannot help; only an explicit infinite family with a uniform proof can.
+2. **Direct sums give simultaneous approximation only.** Any positive measure of the form (e-part) + (π-part)
+   forces both parts to be small together; the best exponent is 1/2 and the statement proved would be linear
+   independence of 1, e, π, not the target (Round 14).
+3. **The twin test.** e^{3x} − e·e^{2x} vanishes at x = 1 with no hypothesis. A "lifting" or "division" argument
+   that does not fail on this function proves nothing (Round 18).
+4. **The control test.** Replace e by a rational number close to it, or π by a rational: if the construction
+   performs equally well, it has not used the arithmetic of both numbers (Rounds 5–6, π-only control).
+
+## 4. The cracks, ranked by how little would have to be true
+
+| Crack | Strength vs target | What is missing | Evidence |
+|---|---|---|---|
+| A. Infinitely many factorial digits of π differ from n − 2 | equivalent | any infinite information on ⌊n!π⌋ mod n | digit n − 2 occurs at n = 2, 53, 85, 128, 2519 only (n ≤ 3000); no known series for π has factorial denominators |
+| B. One explicit integer sequence q_k with q_k·θ mod 1 → an irrational limit, or small and non-zero | equivalent | an identity coupling e and π; none known besides e^{iπ} = −1 | Hermite–Padé couplings measured at exponent −0.6 … −1.0 |
+| C. Explicit q_k with q_k·e and q_k·π both near integers, errors on the same side | stronger (gives independence of 1, e, π) | π-approximations with error o(log Q / (Q log log Q)) at scales fixed by e's convergents | best explicit π-families reach about Q^(−0.16) (literature value, from memory) |
+| D. π is not a value of an E-function with rational coefficients (or: e is not a G-value) | stronger | a separation theorem between E-values and G-values, in one explicit case | Fischler–Rivoal's conjectures; no case proved |
+| E. A recurrence with polynomial coefficients whose solutions approximate θ (Apéry-type) | equivalent if found | existence | large searches (ours and published) found none for mixed e, π constants |
+
+Honest reading: A and B are restatements with the hypothesis moved; C and D are harder problems that happen to
+be cleaner; E would be a discovery, and the structural reason to doubt it is that e-recurrences have factorial
+growth and π-recurrences geometric growth, so a common recurrence has two growth scales and its small solution
+is not small enough.
+
+## 5. What would change my assessment
+
+* An unconditional theorem that upgrades any line of §2 to a contradiction (for instance a proof that e^e, e and
+  e^π are algebraically dependent would refute nothing, but a proof that π has an approximation of exponent > 2
+  infinitely often would finish immediately).
+* A transcendence-degree-3 theorem for few exponentials.
+* A series or integral for π with denominators dividing n! and tail o(1/n!·n) — crack A.
+
+## 6. Scores
+Progress toward the proof across 19 rounds: 2/10. −5 no mechanism exists in any of the routes; −2 several rounds
+(11–13) were spent inside a framework later shown to be a restatement; −1 the finite results, however large, do
+not accumulate toward the target. The 2 is for the map: the equivalences, the four tests, and the consequence
+table are correct, checked, and save anyone else from repeating this.

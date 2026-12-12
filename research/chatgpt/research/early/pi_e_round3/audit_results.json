@@ -1,0 +1,55 @@
+{
+  "exact_arithmetic": "PASS",
+  "pade_determinants": 251,
+  "cramer_propagation_cases": 2000,
+  "independent_e_error_interval_checks": 249,
+  "sharpness_nearest_integer_certificates": 2160,
+  "sharpness_samples": [
+    {
+      "m": 0,
+      "target": "0/4",
+      "scaled_error_display": 0.0
+    },
+    {
+      "m": 1,
+      "target": "1/4",
+      "scaled_error_display": 0.24937346
+    },
+    {
+      "m": 2,
+      "target": "2/4",
+      "scaled_error_display": 0.49874691
+    },
+    {
+      "m": 3,
+      "target": "3/4",
+      "scaled_error_display": 0.74812037
+    },
+    {
+      "m": 4,
+      "target": "4/4",
+      "scaled_error_display": 0.99749383
+    },
+    {
+      "m": 5,
+      "target": "5/4",
+      "scaled_error_display": 1.24686728
+    },
+    {
+      "m": 6,
+      "target": "6/4",
+      "scaled_error_display": 1.49624074
+    },
+    {
+      "m": 7,
+      "target": "7/4",
+      "scaled_error_display": 1.7456142
+    },
+    {
+      "m": 8,
+      "target": "8/4",
+      "scaled_error_display": 1.99498766
+    }
+  ],
+  "lean_kernel": "NOT RUN"
+}

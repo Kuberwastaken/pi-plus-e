@@ -1,0 +1,21 @@
+7-adic root classes modulo 7: [2, 4]
+7-adic root classes modulo 49: [18, 30]
+derivative residues at mod-49 roots: 2, 5
+7^3: [18, 324]
+7^4: [361, 2039]
+7^5: [5163, 11643]
+7^10: [169402916, 113072332]
+7^20: [26540475446725349, 53251790850886651]
+7^30: [4063061165040831772301837, 18476279125651426315561411]
+7^40: [3665851704638398670410320737698718, 2700954056270629315331114401525282]
+3001 recurrence / binomial comparisons passed.
+K=2 H=5 d=7 rows=10 cols=34 V_good=7 exponent=7 divisor_digits=6 determinant_digits=9
+K=3 H=7 d=7 rows=27 cols=70 V_good=686 exponent=13 divisor_digits=37 determinant_digits=60
+K=3 H=8 d=5 rows=33 cols=95 V_good=250 exponent=17 divisor_digits=41 determinant_digits=91
+rank deficient synthetic test 4 10 3 71 72
+eps=0.1 analytic cap=0.0022727273, necessary m>2154.885 (before errors, published column bound)
+eps=0.01 analytic cap=2.4752475e-05, necessary m>197635.57 (before errors, published column bound)
+eps=0.001 analytic cap=2.4975025e-07, necessary m>19587206 (before errors, published column bound)
+eps=0.0001 analytic cap=2.49975e-09, necessary m>1.9569592e+09 (before errors, published column bound)
+1014 exact periodicity checks for A_n and B_n passed.
+Gaussian-rational truncated-log jet minor: size 27 divisor 343 ** 13 ; exact divisibility passed.

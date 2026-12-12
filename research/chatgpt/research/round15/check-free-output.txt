@@ -1,0 +1,4 @@
+M derivative factorization: OK
+free family endpoint values and slope corrections (6,48): OK
+arithmetic coordinates: OK
+two-kernel rational antiderivative: OK

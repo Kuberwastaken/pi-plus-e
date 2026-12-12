@@ -1,0 +1,3 @@
+k  dig|H1| dig(G) dig(q)  log10(ell)  log10(s0-p/q)  eta_raw   eta_reduced  DE|G  log10(G/DE) v2(G)
+24   4513   1107   3407     3371.83    -34.285   -0.9922   -0.9897  True    441.92 1837  sign(ell)=+
+32   8490   2054   6437     6390.16    -46.532   -0.9944   -0.9927  True    804.95 3375  sign(ell)=+

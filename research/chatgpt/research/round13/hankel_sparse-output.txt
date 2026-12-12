@@ -1,0 +1,53 @@
+step 1             k= 2 maxidx=  1 shift=  0 log10|form|=      1.370 log10|q|=      2.979
+step 2             k= 2 maxidx=  2 shift=  0 log10|form|=      4.668 log10|q|=      7.539
+step 3             k= 2 maxidx=  3 shift=  0 log10|form|=      6.610 log10|q|=     10.890
+step 5             k= 2 maxidx=  5 shift=  0 log10|form|=     19.280 log10|q|=     26.297
+shifted            k= 2 maxidx=  1 shift=  4 log10|form|=      9.313 log10|q|=     15.297
+shifted            k= 2 maxidx=  1 shift= 12 log10|form|=     50.477 log10|q|=     62.003
+shifted            k= 2 maxidx=  1 shift= 30 log10|form|=    168.063 log10|q|=    191.991
+step 1             k= 3 maxidx=  2 shift=  0 log10|form|=      4.425 log10|q|=      8.800
+step 2             k= 3 maxidx=  4 shift=  0 log10|form|=     14.799 log10|q|=     21.521
+step 3             k= 3 maxidx=  6 shift=  0 log10|form|=     30.006 log10|q|=     39.151
+step 5             k= 3 maxidx= 10 shift=  0 log10|form|=     66.832 log10|q|=     80.853
+shifted            k= 3 maxidx=  2 shift=  4 log10|form|=     22.436 log10|q|=     30.940
+shifted            k= 3 maxidx=  2 shift= 12 log10|form|=     84.063 log10|q|=     99.350
+shifted            k= 3 maxidx=  2 shift= 30 log10|form|=    260.330 log10|q|=    287.737
+step 1             k= 4 maxidx=  3 shift=  0 log10|form|=      9.803 log10|q|=     16.556
+step 2             k= 4 maxidx=  6 shift=  0 log10|form|=     38.977 log10|q|=     49.162
+step 3             k= 4 maxidx=  9 shift=  0 log10|form|=     70.994 log10|q|=     85.239
+step 5             k= 4 maxidx= 15 shift=  0 log10|form|=    152.195 log10|q|=    173.711
+shifted            k= 4 maxidx=  3 shift=  4 log10|form|=     36.430 log10|q|=     47.802
+shifted            k= 4 maxidx=  3 shift= 12 log10|form|=    121.081 log10|q|=    139.298
+shifted            k= 4 maxidx=  3 shift= 30 log10|form|=    353.748 log10|q|=    384.877
+step 1             k= 5 maxidx=  4 shift=  0 log10|form|=     21.497 log10|q|=     30.781
+step 2             k= 5 maxidx=  8 shift=  0 log10|form|=     75.716 log10|q|=     89.654
+step 3             k= 5 maxidx= 12 shift=  0 log10|form|=    134.172 log10|q|=    153.043
+step 5             k= 5 maxidx= 20 shift=  0 log10|form|=    280.983 log10|q|=    309.894
+shifted            k= 5 maxidx=  4 shift=  4 log10|form|=     57.601 log10|q|=     71.491
+shifted            k= 5 maxidx=  4 shift= 12 log10|form|=    167.364 log10|q|=    188.574
+shifted            k= 5 maxidx=  4 shift= 30 log10|form|=    466.500 log10|q|=    501.392
+step 1             k= 6 maxidx=  5 shift=  0 log10|form|=     38.736 log10|q|=     50.651
+step 2             k= 6 maxidx= 10 shift=  0 log10|form|=    123.770 log10|q|=    141.205
+step 3             k= 6 maxidx= 15 shift=  0 log10|form|=    219.184 log10|q|=    243.062
+step 5             k= 6 maxidx= 25 shift=  0 log10|form|=    447.099 log10|q|=    483.131
+shifted            k= 6 maxidx=  5 shift=  4 log10|form|=     82.612 log10|q|=     99.058
+shifted            k= 6 maxidx=  5 shift= 12 log10|form|=    215.534 log10|q|=    239.464
+shifted            k= 6 maxidx=  5 shift= 30 log10|form|=    577.423 log10|q|=    615.531
+step 1             k= 8 maxidx=  7 shift=  0 log10|form|=     85.220 log10|q|=    102.070
+step 2             k= 8 maxidx= 14 shift=  0 log10|form|=    267.127 log10|q|=    291.740
+step 3             k= 8 maxidx= 21 shift=  0 log10|form|=    464.715 log10|q|=    498.223
+step 5             k= 8 maxidx= 35 shift=  0 log10|form|=    927.484 log10|q|=    978.059
+shifted            k= 8 maxidx=  7 shift=  4 log10|form|=    156.939 log10|q|=    178.505
+shifted            k= 8 maxidx=  7 shift= 12 log10|form|=    337.625 log10|q|=    367.096
+shifted            k= 8 maxidx=  7 shift= 30 log10|form|=    831.814 log10|q|=    876.195
+step 1             k=10 maxidx=  9 shift=  0 log10|form|=    157.170 log10|q|=    179.036
+step 2             k=10 maxidx= 18 shift=  0 log10|form|=    466.469 log10|q|=    498.281
+step 3             k=10 maxidx= 27 shift=  0 log10|form|=    808.336 log10|q|=    851.458
+step 5             k=10 maxidx= 45 shift=  0 log10|form|=   1589.668 log10|q|=   1654.608
+shifted            k=10 maxidx=  9 shift=  4 log10|form|=    251.078 log10|q|=    277.769
+shifted            k=10 maxidx=  9 shift= 12 log10|form|=    485.312 log10|q|=    520.180
+shifted            k=10 maxidx=  9 shift= 30 log10|form|=   1113.184 log10|q|=   1163.493
+p5 gap             k= 2 maxidx=  1 shift= 91 log10|form|=    664.253 log10|q|=    726.434
+p5 gap             k= 3 maxidx=  2 shift= 91 log10|form|=   1000.407 log10|q|=   1067.345
+p5 gap             k= 4 maxidx=  3 shift= 91 log10|form|=   1344.538 log10|q|=   1415.906
+p5 gap             k= 5 maxidx=  4 shift= 91 log10|form|=   1704.568 log10|q|=   1780.134

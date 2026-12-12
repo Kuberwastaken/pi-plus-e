@@ -1,0 +1,2 @@
+monomial certified interval: 1.4504378647 1.4504378648
+bernstein certified interval: 2.1395381546 2.1395381547

@@ -1,0 +1,40 @@
+ends=[1]    mode=constant n= 2 log10|form|=     0.526 log10|q|=     2.696
+ends=[1]    mode=high     n= 2 log10|form|=     2.691 log10|q|=     5.645
+ends=[1]    mode=constant n= 3 log10|form|=    11.632 log10|q|=    12.205
+ends=[1]    mode=high     n= 3 log10|form|=    12.235 log10|q|=    17.509
+ends=[1]    mode=constant n= 4 log10|form|=    26.506 log10|q|=    27.216
+ends=[1]    mode=high     n= 4 log10|form|=    32.759 log10|q|=    40.148
+ends=[1]    mode=constant n= 5 log10|form|=    50.925 log10|q|=    51.743
+ends=[1]    mode=high     n= 5 log10|form|=    54.411 log10|q|=    63.906
+ends=[1]    mode=constant n= 6 log10|form|=    80.139 log10|q|=    81.046
+ends=[1]    mode=high     n= 6 log10|form|=    90.021 log10|q|=   101.617
+ends=[1]    mode=constant n= 8 log10|form|=   163.574 log10|q|=   164.617
+ends=[1]    mode=high     n= 8 log10|form|=   178.880 log10|q|=   194.669
+ends=[1]    mode=constant n=10 log10|form|=   280.662 log10|q|=   281.811
+ends=[1]    mode=high     n=10 log10|form|=   301.084 log10|q|=   321.061
+ends=[1]    mode=constant n=12 log10|form|=   428.145 log10|q|=   429.378
+ends=[1]    mode=high     n=12 log10|form|=   459.714 log10|q|=   483.876
+ends=[1]    mode=constant n=16 log10|form|=   830.953 log10|q|=   832.318
+ends=[1]    mode=high     n=16 log10|form|=   877.124 log10|q|=   909.651
+ends=[1]    mode=constant n=20 log10|form|=  1375.855 log10|q|=  1377.322
+ends=[1]    mode=high     n=20 log10|form|=  1434.421 log10|q|=  1475.313
+ends=[4, 9] mode=constant n= 2 log10|form|=     5.011 log10|q|=     5.436
+ends=[4, 9] mode=high     n= 2 log10|form|=     7.534 log10|q|=    15.642
+ends=[4, 9] mode=constant n= 3 log10|form|=    17.151 log10|q|=    19.503
+ends=[4, 9] mode=high     n= 3 log10|form|=    24.471 log10|q|=    37.879
+ends=[4, 9] mode=constant n= 4 log10|form|=    41.161 log10|q|=    44.573
+ends=[4, 9] mode=high     n= 4 log10|form|=    54.770 log10|q|=    73.640
+ends=[4, 9] mode=constant n= 5 log10|form|=    83.283 log10|q|=    88.151
+ends=[4, 9] mode=high     n= 5 log10|form|=   101.758 log10|q|=   125.500
+ends=[4, 9] mode=constant n= 6 log10|form|=   132.704 log10|q|=   137.714
+ends=[4, 9] mode=high     n= 6 log10|form|=   157.579 log10|q|=   186.234
+ends=[4, 9] mode=constant n= 8 log10|form|=   275.946 log10|q|=   282.074
+ends=[4, 9] mode=high     n= 8 log10|form|=   316.344 log10|q|=   354.831
+ends=[4, 9] mode=constant n=10 log10|form|=   478.456 log10|q|=   485.818
+ends=[4, 9] mode=high     n=10 log10|form|=   525.139 log10|q|=   573.457
+ends=[4, 9] mode=constant n=12 log10|form|=   752.021 log10|q|=   760.632
+ends=[4, 9] mode=high     n=12 log10|form|=   819.980 log10|q|=   878.128
+ends=[4, 9] mode=constant n=16 log10|form|=  1480.539 log10|q|=  1491.649
+ends=[4, 9] mode=high     n=16 log10|form|=  1581.133 log10|q|=  1658.940
+ends=[4, 9] mode=constant n=20 log10|form|=  2460.813 log10|q|=  2474.410
+ends=[4, 9] mode=high     n=20 log10|form|=  2599.461 log10|q|=  2696.927

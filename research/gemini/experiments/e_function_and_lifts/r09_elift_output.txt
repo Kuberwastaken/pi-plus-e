@@ -1,0 +1,6 @@
+dependency (height 2):  +2*Shi(1) -1*Ein(1) +1*Ein(-1) -> drop Shi(1)
+independent E-values kept: 52
+lattice dim 104, 5200 bits; chance-sized relation height ~ 10^15.1
+shortest vector found: height 10^15.3, residual 10^-1549.6
+verdict: no relation (chance-sized only)
+control (pi replaced by 22/7 - e): shortest height 22 -> detected

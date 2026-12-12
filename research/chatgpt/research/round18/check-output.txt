@@ -1,0 +1,28 @@
+p=  2 k= 14 beta_den_bits=  58 G_p(1)=0 mod p^32; exp residue=13
+p=  3 k= 11 beta_den_bits=  38 G_p(1)=0 mod p^32; exp residue=4
+p=  5 k= 17 beta_den_bits=  81 G_p(1)=0 mod p^32; exp residue=6
+p=  7 k= 23 beta_den_bits= 131 G_p(1)=0 mod p^32; exp residue=8
+p= 11 k= 35 beta_den_bits= 243 G_p(1)=0 mod p^32; exp residue=12
+p= 13 k= 42 beta_den_bits= 312 G_p(1)=0 mod p^32; exp residue=14
+p= 17 k= 54 beta_den_bits= 442 G_p(1)=0 mod p^32; exp residue=18
+p= 19 k= 60 beta_den_bits= 511 G_p(1)=0 mod p^32; exp residue=20
+p= 23 k= 73 beta_den_bits= 661 G_p(1)=0 mod p^32; exp residue=24
+p= 29 k= 92 beta_den_bits= 895 G_p(1)=0 mod p^32; exp residue=30
+p= 31 k= 98 beta_den_bits= 972 G_p(1)=0 mod p^32; exp residue=32
+p= 37 k=117 beta_den_bits=1220 G_p(1)=0 mod p^32; exp residue=38
+p= 41 k=129 beta_den_bits=1383 G_p(1)=0 mod p^32; exp residue=42
+p= 43 k=136 beta_den_bits=1477 G_p(1)=0 mod p^32; exp residue=44
+p= 47 k=148 beta_den_bits=1645 G_p(1)=0 mod p^32; exp residue=48
+p= 53 k=167 beta_den_bits=1914 G_p(1)=0 mod p^32; exp residue=54
+p= 59 k=186 beta_den_bits=2189 G_p(1)=0 mod p^32; exp residue=60
+p= 61 k=192 beta_den_bits=2278 G_p(1)=0 mod p^32; exp residue=62
+p= 67 k=211 beta_den_bits=2560 G_p(1)=0 mod p^32; exp residue=68
+p= 71 k=224 beta_den_bits=2756 G_p(1)=0 mod p^32; exp residue=72
+p= 73 k=230 beta_den_bits=2848 G_p(1)=0 mod p^32; exp residue=74
+p= 79 k=249 beta_den_bits=3140 G_p(1)=0 mod p^32; exp residue=80
+p= 83 k=261 beta_den_bits=3328 G_p(1)=0 mod p^32; exp residue=84
+p= 89 k=280 beta_den_bits=3627 G_p(1)=0 mod p^32; exp residue=90
+p= 97 k=305 beta_den_bits=4027 G_p(1)=0 mod p^32; exp residue=98
+p=101 k=318 beta_den_bits=4235 G_p(1)=0 mod p^32; exp residue=102
+Passed 130 p-adic Machin residue tests and 26 power-residue obstructions.
+Passed 81 exact Borel convolution coefficient identities.

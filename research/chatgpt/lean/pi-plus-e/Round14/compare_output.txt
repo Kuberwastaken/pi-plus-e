@@ -1,0 +1,77 @@
+== Bernstein (Gamma_0, 4|q) : records of the Diophantine quantity s(q) alone
+   q=-68             s=5.285e-01  u/v=0.422  eta=-log s/log q=0.151
+   q=-132            s=4.966e-01  u/v=0.603  eta=-log s/log q=0.143
+   q=+156            s=1.404e-01  u/v=0.588  eta=-log s/log q=0.389
+   q=-600            s=7.531e-02  u/v=0.696  eta=-log s/log q=0.404
+   q=+756            s=6.511e-02  u/v=0.478  eta=-log s/log q=0.412
+   q=+2112           s=5.491e-02  u/v=0.257  eta=-log s/log q=0.379
+   q=+8228           s=4.724e-02  u/v=0.940  eta=-log s/log q=0.339
+   q=-8828           s=2.807e-02  u/v=0.400  eta=-log s/log q=0.393
+   q=+18412          s=8.963e-03  u/v=1.276  eta=-log s/log q=0.480
+   q=+122012         s=5.304e-03  u/v=0.861  eta=-log s/log q=0.447
+   q=-638656         s=2.793e-03  u/v=0.253  eta=-log s/log q=0.440
+   q=+2714816        s=1.858e-03  u/v=0.283  eta=-log s/log q=0.424
+   q=+6068288        s=9.232e-04  u/v=0.384  eta=-log s/log q=0.447
+   q=+15490048       s=9.116e-04  u/v=0.648  eta=-log s/log q=0.423
+   q=+24911808       s=9.001e-04  u/v=1.048  eta=-log s/log q=0.412
+   q=-35197836       s=2.600e-04  u/v=0.836  eta=-log s/log q=0.475
+   q=+251588872      s=2.515e-04  u/v=0.761  eta=-log s/log q=0.428
+   q=+538375580      s=2.430e-04  u/v=0.687  eta=-log s/log q=0.414
+   q=-739276568      s=1.571e-04  u/v=0.259  eta=-log s/log q=0.429
+   q=+2424798980     s=5.184e-05  u/v=1.162  eta=-log s/log q=0.457
+   q=+2711585688     s=4.332e-05  u/v=0.721  eta=-log s/log q=0.463
+   q=+2998372396     s=3.480e-05  u/v=0.321  eta=-log s/log q=0.470
+   q=-13019552860    s=2.639e-05  u/v=0.452  eta=-log s/log q=0.453
+   q=-29037478116    s=1.797e-05  u/v=0.798  eta=-log s/log q=0.454
+   q=+60786541920    s=7.374e-06  u/v=0.425  eta=-log s/log q=0.476
+   q=-195379178620   s=4.268e-06  u/v=0.608  eta=-log s/log q=0.476
+   certificate found by lattice search      vs   best cone point with |q'|<=|q|
+   N=10 q=           400 form=9.4979e-01   record q'=           156 s=1.4042e-01   ratio 6.8
+   N=12 q=           468 form=4.2126e-01   record q'=           156 s=1.4042e-01   ratio 3.0
+   N=14 q=          1512 form=1.3022e-01   record q'=           756 s=6.5108e-02   ratio 2.0
+   N=16 q=         -8072 form=9.3181e-02   record q'=          2112 s=5.4906e-02   ratio 1.7
+   N=18 q=          9584 form=3.7036e-02   record q'=         -8828 s=2.8072e-02   ratio 1.3
+   N=20 q=        113184 form=3.3376e-02   record q'=         18412 s=8.9635e-03   ratio 3.7
+   N=24 q=       -516644 form=8.0964e-03   record q'=        122012 s=5.3037e-03   ratio 1.5
+   N=28 q=      15837672 form=7.8594e-03   record q'=      15490048 s=9.1165e-04   ratio 8.6
+   N=32 q=     222459324 form=1.4347e-03   record q'=     -35197836 s=2.6004e-04   ratio 5.5
+   N=36 q=    1650324576 form=4.6897e-04   record q'=    -739276568 s=1.5708e-04   ratio 3.0
+   N=40 q=   26124991440 form=3.3879e-04   record q'=  -13019552860 s=2.6389e-05   ratio 12.8
+   N=48 q=  364719251520 form=4.4258e-05   record q'= -195379178620 s=4.2681e-06   ratio 10.4
+== free family : records of the Diophantine quantity s(q) alone
+   q=-61             s=5.477e-01  u/v=0.509  eta=-log s/log q=0.146
+   q=-75             s=5.094e-01  u/v=0.339  eta=-log s/log q=0.156
+   q=+163            s=1.595e-01  u/v=1.004  eta=-log s/log q=0.360
+   q=-522            s=1.455e-01  u/v=0.642  eta=-log s/log q=0.308
+   q=+834            s=1.353e-01  u/v=0.533  eta=-log s/log q=0.297
+   q=-1207           s=1.315e-01  u/v=0.346  eta=-log s/log q=0.286
+   q=+2190           s=1.251e-01  u/v=0.423  eta=-log s/log q=0.270
+   q=+3546           s=1.149e-01  u/v=0.313  eta=-log s/log q=0.265
+   q=-4753           s=1.659e-02  u/v=0.639  eta=-log s/log q=0.484
+   q=+37502          s=1.283e-02  u/v=0.667  eta=-log s/log q=0.414
+   q=-42255          s=3.761e-03  u/v=0.552  eta=-log s/log q=0.524
+   q=+1850548        s=3.007e-03  u/v=0.570  eta=-log s/log q=0.402
+   q=-1892803        s=7.545e-04  u/v=0.487  eta=-log s/log q=0.497
+   q=+7528957        s=7.430e-04  u/v=0.888  eta=-log s/log q=0.455
+   q=+41266124       s=6.631e-04  u/v=0.262  eta=-log s/log q=0.417
+   q=+50687884       s=6.516e-04  u/v=0.583  eta=-log s/log q=0.414
+   q=+60109644       s=6.401e-04  u/v=1.149  eta=-log s/log q=0.411
+   q=+93846811       s=5.602e-04  u/v=0.303  eta=-log s/log q=0.408
+   q=+103268571      s=5.487e-04  u/v=0.737  eta=-log s/log q=0.407
+   q=+146427498      s=4.573e-04  u/v=0.369  eta=-log s/log q=0.409
+   q=-148320301      s=2.972e-04  u/v=0.717  eta=-log s/log q=0.432
+   q=+251588872      s=2.515e-04  u/v=0.761  eta=-log s/log q=0.428
+   q=-399909173      s=4.566e-05  u/v=0.507  eta=-log s/log q=0.505
+   q=+2998372396     s=3.480e-05  u/v=0.321  eta=-log s/log q=0.470
+   q=+28637568943    s=2.768e-05  u/v=0.363  eta=-log s/log q=0.436
+   q=-29037478116    s=1.798e-05  u/v=0.798  eta=-log s/log q=0.454
+   q=+79915962037    s=1.344e-05  u/v=0.638  eta=-log s/log q=0.447
+   q=-134592636700   s=1.166e-05  u/v=0.486  eta=-log s/log q=0.443
+   certificate found by lattice search      vs   best cone point with |q'|<=|q|
+   N=18 q=            96 form=2.5480e+00   record q'=           -75 s=5.0941e-01   ratio 5.0
+   N=22 q=          6048 form=5.2087e-01   record q'=         -4753 s=1.6587e-02   ratio 31.4
+   N=26 q=         38336 form=1.4814e-01   record q'=         37502 s=1.2826e-02   ratio 11.6
+   N=30 q=        132352 form=1.0745e-01   record q'=        -42255 s=3.7610e-03   ratio 28.6
+   N=36 q=     -80897728 form=3.7072e-02   record q'=      60109644 s=6.4007e-04   ratio 57.9
+   N=42 q=   -2551603200 form=5.8412e-03   record q'=    -399909173 s=4.5660e-05   ratio 127.9
+   N=48 q= -144541570944 form=2.5593e-03   record q'= -134592636700 s=1.1664e-05   ratio 219.4

@@ -1,0 +1,9 @@
+Checked 32508 p-integrality bounds and all 906 boundary residues at degrees 0..300; 871 are nonzero.
+p= 5 nonzero_fraction=0.87606 longest_zero_run=15625 ending_at=156249
+p= 7 nonzero_fraction=0.91527 longest_zero_run=2401 ending_at=33613
+p=11 nonzero_fraction=0.93482 longest_zero_run=1331 ending_at=29281
+p=13 nonzero_fraction=0.92000 longest_zero_run=2197 ending_at=57121
+p=17 nonzero_fraction=0.94567 longest_zero_run=4913 ending_at=167041
+p=19 nonzero_fraction=0.96824 longest_zero_run=361 ending_at=13717
+p=23 nonzero_fraction=0.95025 longest_zero_run=529 ending_at=24333
+p=31 nonzero_fraction=0.96149 longest_zero_run=961 ending_at=59581

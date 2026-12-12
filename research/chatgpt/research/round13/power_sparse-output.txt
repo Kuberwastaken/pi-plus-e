@@ -1,0 +1,25 @@
+n= 4 m= 1 logMod=     40.27 indexLB=      46.56 volUB=      27.73 ratio=  1.679 sufficientIndexUB=      58.09 volLB=      20.17
+n= 4 m= 3 logMod=    164.82 indexLB=     206.94 volUB=      55.45 ratio=  3.732 sufficientIndexUB=     261.50 volLB=      47.89
+n= 4 m= 5 logMod=    316.21 indexLB=     403.24 volUB=      83.18 ratio=  4.848 sufficientIndexUB=     479.99 volLB=      75.62
+n= 4 m= 7 logMod=    489.88 indexLB=     614.66 volUB=     110.90 ratio=  5.542 sufficientIndexUB=     736.19 volLB=     103.34
+n= 4 m= 9 logMod=    655.28 indexLB=     817.18 volUB=     138.63 ratio=  5.895 sufficientIndexUB=     973.55 volLB=     131.07
+n= 8 m= 1 logMod=    103.19 indexLB=     227.91 volUB=      99.81 ratio=  2.283 sufficientIndexUB=     285.11 volLB=      81.47
+n= 8 m= 3 logMod=    400.62 indexLB=     910.73 volUB=     199.63 ratio=  4.562 sufficientIndexUB=    1117.38 volLB=     181.28
+n= 8 m= 5 logMod=    750.35 indexLB=    1716.92 volUB=     299.44 ratio=  5.734 sufficientIndexUB=    2050.75 volLB=     281.09
+n= 8 m= 7 logMod=   1131.82 indexLB=    2573.29 volUB=     399.25 ratio=  6.445 sufficientIndexUB=    3010.78 volLB=     380.91
+n= 8 m= 9 logMod=   1515.78 indexLB=    3435.93 volUB=     499.07 ratio=  6.885 sufficientIndexUB=    4036.32 volLB=     480.72
+n=12 m= 1 logMod=    171.00 indexLB=     557.83 volUB=     216.26 ratio=  2.579 sufficientIndexUB=     676.12 volLB=     185.39
+n=12 m= 3 logMod=    655.28 indexLB=    2178.62 volUB=     432.52 ratio=  5.037 sufficientIndexUB=    2619.40 volLB=     401.65
+n=12 m= 5 logMod=   1223.73 indexLB=    4042.11 volUB=     648.79 ratio=  6.230 sufficientIndexUB=    4765.85 volLB=     617.92
+n=12 m= 7 logMod=   1818.56 indexLB=    6037.21 volUB=     865.05 ratio=  6.979 sufficientIndexUB=    7088.96 volLB=     834.18
+n=12 m= 9 logMod=   2444.49 indexLB=    8037.87 volUB=    1081.31 ratio=  7.433 sufficientIndexUB=    9346.86 volLB=    1050.44
+n=16 m= 1 logMod=    248.81 indexLB=    1055.16 volUB=     377.07 ratio=  2.798 sufficientIndexUB=    1294.61 volLB=     332.48
+n=16 m= 3 logMod=    930.69 indexLB=    4033.90 volUB=     754.14 ratio=  5.349 sufficientIndexUB=    4766.87 volLB=     709.55
+n=16 m= 5 logMod=   1726.87 indexLB=    7457.05 volUB=    1131.22 ratio=  6.592 sufficientIndexUB=    8722.01 volLB=    1086.62
+n=16 m= 7 logMod=   2551.03 indexLB=   11079.89 volUB=    1508.29 ratio=  7.346 sufficientIndexUB=   12811.97 volLB=    1463.69
+n=16 m= 9 logMod=   3425.49 indexLB=   14773.13 volUB=    1885.36 ratio=  7.836 sufficientIndexUB=   17127.00 volLB=    1840.76
+n=24 m= 1 logMod=    404.47 indexLB=    2574.72 volUB=     831.78 ratio=  3.095 sufficientIndexUB=    3092.05 volLB=     757.14
+n=24 m= 3 logMod=   1515.78 indexLB=    9675.25 volUB=    1663.55 ratio=  5.816 sufficientIndexUB=   11400.32 volLB=    1588.91
+n=24 m= 5 logMod=   2765.19 indexLB=   17686.36 volUB=    2495.33 ratio=  7.088 sufficientIndexUB=   20483.25 volLB=    2420.69
+n=24 m= 7 logMod=   4087.28 indexLB=   26207.62 volUB=    3327.11 ratio=  7.877 sufficientIndexUB=   30065.33 volLB=    3252.47
+n=24 m= 9 logMod=   5483.32 indexLB=   34921.68 volUB=    4158.88 ratio=  8.397 sufficientIndexUB=   40101.00 volLB=    4084.24
