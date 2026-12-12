@@ -3,3 +3,9 @@ __pycache__/
 .lake/
 lake-manifest.json
 *.olean
+
+/refs/
+node_modules/
+/site/.cache/
+.DS_Store
+

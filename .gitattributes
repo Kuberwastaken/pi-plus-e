@@ -1,0 +1,4 @@
+* -text
+/site/** text=auto eol=lf
+/analysis/** text=auto eol=lf
+/checks/** text=auto eol=lf
