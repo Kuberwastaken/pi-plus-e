@@ -1,0 +1,5 @@
+I spent ~20 model-hours trying to prove π + e is irrational with Claude, ChatGPT and Gemini.
+
+Then OpenAI released a proof of Schanuel’s conjecture.
+
+Did any of them suggest the right approach only for me to tell them to try something else? I went back through the chats.

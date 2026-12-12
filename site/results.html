@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partial results for π + e — Kuber Mehta</title>
+<meta name="description" content="Three models, a failed proof search, and the logarithm we overlooked. Explore the calculations, experiments and Lean sources behind the search for a proof that π + e is irrational.">
+<meta property="og:image" content="cover.png">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="vendor/katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="vendor/katex.min.js"></script><script defer src="vendor/auto-render.min.js"></script>
+<script defer src="intro.js"></script>
+<script defer src="reader.js"></script>
+</head><body id="top">
+<a class="skip" href="#begin">Skip to the text</a>
+<header><a class="brand" href="https://kuber.studio/blog/"><img src="mark.svg" width="30" height="30" alt=""> Kuber Mehta</a>
+<nav><a href="index.html">The story</a><a href="#archive">Archive ↗</a></nav></header>
+<main class="essay" id="begin">
+<a href="index.html">← Back to the story</a>
+<h1>Partial results</h1>
+<p>I wanted to keep these in one place because there’s quite a bit of actual maths in between all the times I asked Claude to please try again.</p>
+<p>We never proved the sum irrational. Here’s <a href="#file/research/claude/RESULTS.md">the full list of results</a>, <a href="#file/research/claude/ATTEMPTS.md">everything we tried</a> and <a href="#file/analysis/two-notebooks.md">a few corrections</a> to the earlier notes.</p>
+<p class="aside">The Lean references use the <a href="#file/research/claude/lean/COMPILE_LOG.txt">original compile log</a>. I haven’t rebuilt the Lean project for this write-up. We independently checked the arithmetic where indicated.</p>
+<h2>How many digits would the denominator need?</h2>
+<div class="bigDigits">100,019 <em>digits</em></div>
+<p>In the denominator alone. If you wrote 100 digits per line, you’d need 1,001 lines just to get to the bottom of the fraction.</p>
+<p>This is a new check for the write-up. The original shared Lean result requires at least <a href="#file/research/claude/lean/PiPlusE/Basic.lean">251 digits</a>. A separate <a href="#file/research/chatgpt/research/early/pi_e/certificates.json">ChatGPT calculation</a> reaches 359. Claude’s later <a href="#file/research/claude/notes/Round21.md">interval calculation</a> reaches 100,015.</p>
+<p>I was curious if the last number would hold up using just integers. It did. Then I gave the calculation another ten decimal places and the lower bound grew by four digits.</p>
+<div class="reslist"><a href="#file/analysis/frontier.md">Why this works</a><a href="#file/checks/frontier.py">Reproduce it</a><a href="index.html#what-did-we-get">See the first 3,000 multiples</a></div>
+<h2 id="quarter">Why ¼?</h2>
+<p>Pick a number x. Multiply it by 1, 1, 7, 71, 1,001, … These numbers come from approximating e. Keep track of how far the products land from a whole number. Start counting at n = 0.</p>
+<p>Suppose that from some point on the distance never exceeds \(c/n\) at step n, with \(c&lt;1/4\). Then x has a very special form.</p>
+<div class="display">\[2x=Pe-Q,\qquad P,Q\in\mathbb Z\]</div>
+<p>Where does ¼ come from? Each multiplier is \(4n+6\) times the previous one plus the one before that, starting with \(B_2=6B_1+B_0\) at \(n=0\). If the errors shrink fast enough, the nearest whole numbers have to obey that same recurrence. Their discrepancy would otherwise be a nonzero integer smaller than one. The error bound in this calculation tends to \(4c\).</p><p>The exact threshold matters. Allow \(c=1/4\) and there’s a number outside that family that passes the test. The file proves both statements. What it can’t tell us is where multiples of π land.</p>
+<div class="reslist"><a href="#file/research/claude/lean/Pade/M5_GapQuarter.lean">The Lean theorems</a><a href="#file/analysis/threads.md">Why ¼?</a><a href="#file/research/claude/notes/Round03.md">Numerical witness</a></div>
+<h2>Three results with very different caveats</h2>
+<h3>No small linear relation</h3>
+<p>Suppose \(Ae+B\pi+C=0\) for integers A, B, C with \(|A|,|B|\le10^{163}\). Then all three must vanish. C has no size limit. The proof uses three simultaneous approximations whose integer rows have determinant −1. We checked that arithmetic again. <a href="#file/research/claude/lean/Bounds/HeightIndep_500.lean">Read the certificate.</a></p>
+<h3>The sum or the product</h3>
+<p>The sum and product determine a quadratic with roots π and e. If both coefficients were algebraic, both roots would be algebraic. Impossible. So at least one of the two expressions is transcendental. This was a particularly annoying “or” to have in our final answer. <a href="#file/research/claude/lean/Transcendence/Hermite.lean">Read the formalization.</a></p>
+<h3>At most one exception</h3>
+<p>For rational \(\beta\ne0\) and a positive integer n, at most one pair \((\beta,n)\) can make \(\beta\pi+e^n\) rational. Two distinct exceptions would let us eliminate π and trap e in a polynomial equation. <a href="#file/research/claude/lean/Transcendence/OneDim.lean">This file</a> assumes the transcendence of e. The <a href="#file/research/claude/lean/Transcendence/Hermite.lean">previous file</a> proves it.</p>
+<h2>What would have been enough?</h2>
+<p><a href="#file/research/claude/lean/Criteria/Digits.lean">Factorial digits.</a> If \(\pi+e=a/b\), the nth factorial digit of π has to be \(n-2\) for every \(n&gt;b\) with \(n\ge2\). Infinitely many exceptions would finish it. Some summaries call the Lean result an equivalence. The <a href="#file/analysis/two-notebooks.md">audit explains the missing direction</a>.</p>
+<p><a href="#file/research/claude/lean/PositiveKernel/TwoKernelLift.lean">Two positive kernels.</a> A sequence of tiny positive certificates would prove irrationality. We proved the converse as well. Give us irrationality and we can make the certificates.</p>
+<p><a href="#file/research/claude/lean/Pade/ZeroOne.lean">An infinite Padé test.</a> Here the target is stronger. The file characterizes rational linear independence of \(1,e,\pi\) by how often multiples of π, scaled by the denominators for e, keep a certain distance from integers.</p>
+<p><a href="#file/research/claude/lean/Bridge/FromAlgebraicIndependence.lean">The final bridge.</a> If you grant the algebraic independence of e and π, the Lean file proves the sum, difference and product irrational. That “if” is the input from outside the project.</p>
+<h2>1,205,792,048 tries</h2>
+<p>The last two searches are worth separating. These are candidate counts from the notebook. There’s no assumption they’re independent and no probability of success implied.</p>
+<div class="compare"><div><a href="#file/research/claude/notes/Round25.md">Continued fractions</a><b>795,576,954</b><div><i style="width:100%"></i></div><span>1,339 control hits · 0 target hits</span></div>
+<div><a href="#file/research/claude/notes/Round26.md">Four-term recurrences</a><b>410,215,094</b><div><i style="width:51.56%"></i></div><span>644 control hits · 0 target hits</span></div></div>
+<p>The detectors recognized examples built from exponentials. The ranges didn’t include a comparable known success for the π side. So the zeros tell us what these particular searches returned. They can’t rule out a mechanism outside the boxes.</p>
+<h2>What about the tower of πs?</h2>
+<p>The separate <a href="https://kuber.studio/pitower/">PiTower project</a> proves in Lean 4 that, assuming Schanuel, the finite towers and \(\log\pi\) are jointly algebraically independent. That includes the famous question about four πs. Here’s <a href="#file/analysis/pitower.md">the induction and a few related deductions</a>, with the Lean scope marked separately.</p>
+<h2>Where everything lives</h2><p>Start with the <a href="#file/research/claude/TIMELINE.md">per-round notebook</a> and <a href="#file/analysis/density.md">continued fraction comparison</a>.</p>
+<p><a href="#file/research/chatgpt/docs/ATTEMPT-INDEX.md">ChatGPT’s index through Round 33</a> overlaps the Claude work through Round 22. Later passes have different evidence. For 25–33 we recovered report summaries, but the original attachments are missing.</p>
+<p><a href="#file/research/gemini/RESULTS_SUMMARY.md">Gemini’s own retrospective</a> is a snapshot of the shared work, with a few claims that need the <a href="#file/analysis/two-notebooks.md">corrections beside them</a>. The <a href="#file/analysis/threads.md">search history</a> traces Neon’s suggestions through the experiments.</p>
+<p><a href="#file/analysis/release.md">What OpenAI did</a> · <a href="#file/analysis/first-principles.md">Two walks and a fraction</a> · <a href="#archive">Full archive</a></p>
+</main><footer><a href="#top">Back to top ↑</a><a href="https://kuber.studio/blog/">More from MindDump ↗</a></footer>
+<dialog id="library"><div class="toolbar"><button id="back">← Index</button><strong>Research archive</strong><button class="close" aria-label="Close archive">×</button></div><div id="shelf"></div></dialog>
+</body></html>

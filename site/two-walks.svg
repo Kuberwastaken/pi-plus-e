@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 254" width="560" height="254" role="img" aria-labelledby="title desc">
+<title id="title">Two exponentials starting at one</title>
+<desc id="desc">One point follows the upper unit semicircle to minus one. The other moves to e along the positive real axis.</desc>
+<style>.trace{animation:go 7s linear infinite}.growth{animation:grow 7s linear infinite}
+@keyframes go{0%,8%{stroke-dashoffset:100}62%,100%{stroke-dashoffset:0}}
+@keyframes grow{8%{stroke-dashoffset:100.000}10.7%{stroke-dashoffset:97.016}13.4%{stroke-dashoffset:93.879}16.1%{stroke-dashoffset:90.582}18.8%{stroke-dashoffset:87.115}21.5%{stroke-dashoffset:83.470}24.2%{stroke-dashoffset:79.639}26.9%{stroke-dashoffset:75.611}29.6%{stroke-dashoffset:71.377}32.3%{stroke-dashoffset:66.926}35%{stroke-dashoffset:62.246}37.7%{stroke-dashoffset:57.326}40.4%{stroke-dashoffset:52.155}43.1%{stroke-dashoffset:46.718}45.8%{stroke-dashoffset:41.002}48.5%{stroke-dashoffset:34.993}51.2%{stroke-dashoffset:28.676}53.9%{stroke-dashoffset:22.036}56.6%{stroke-dashoffset:15.054}59.3%{stroke-dashoffset:7.715}62%{stroke-dashoffset:0.000}}
+@media(prefers-reduced-motion:reduce){.trace,.growth{animation:none}}</style>
+<g fill="none" stroke="#999"><path d="M25 151H535M167 12V230"/><circle cx="167" cy="151" r="124" stroke-dasharray="3 5"/></g>
+<g fill="none" stroke="#181818" stroke-width="3.2"><path class="trace" pathLength="100" stroke-dasharray="100" d="M291 151A124 124 0 0 0 43 151"/><path class="growth" pathLength="100" stroke-dasharray="100" d="M291 151H504.06"/></g>
+<g fill="#111"><circle cx="291" cy="151" r="4"/><circle cx="43" cy="151" r="5"/><circle cx="504.06" cy="151" r="5"/></g>
+<g fill="#222" text-anchor="middle" font-size="23" font-family="Georgia,serif"><text x="43" y="182">−1</text><text x="167" y="182">0</text><text x="291" y="182">1</text><text x="504" y="182" font-style="italic">e</text><text x="238" y="23">½ turn</text><text x="395" y="128">Growth</text></g></svg>
