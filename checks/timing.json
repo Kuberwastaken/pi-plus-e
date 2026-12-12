@@ -1,0 +1,675 @@
+{
+  "totals": {
+    "claude_seconds": 48360.709808,
+    "chatgpt_seconds": 12531.788337,
+    "reported_seconds": 12520,
+    "summed_seconds": 60892.498145,
+    "overlap_seconds": 8971.37541,
+    "union_seconds": 51921.122735
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "claude_seconds": 6029.314983,
+      "chatgpt_seconds": 0,
+      "reported_seconds": 0,
+      "summed_seconds": 6029.314983,
+      "overlap_seconds": 0.0,
+      "union_seconds": 6029.314983
+    },
+    {
+      "date": "2026-11-30",
+      "claude_seconds": 15683.739364,
+      "chatgpt_seconds": 779.160372,
+      "reported_seconds": 777,
+      "summed_seconds": 16462.899736,
+      "overlap_seconds": 41.434733,
+      "union_seconds": 16421.465003
+    },
+    {
+      "date": "2026-12-01",
+      "claude_seconds": 20243.514096,
+      "chatgpt_seconds": 11308.627595,
+      "reported_seconds": 11299,
+      "summed_seconds": 31552.141691,
+      "overlap_seconds": 8929.940677,
+      "union_seconds": 22622.201014
+    },
+    {
+      "date": "2026-12-02",
+      "claude_seconds": 0,
+      "chatgpt_seconds": 444.00037,
+      "reported_seconds": 444,
+      "summed_seconds": 444.00037,
+      "overlap_seconds": 0.0,
+      "union_seconds": 444.00037
+    },
+    {
+      "date": "2026-12-05",
+      "claude_seconds": 6404.141365,
+      "chatgpt_seconds": 0,
+      "reported_seconds": 0,
+      "summed_seconds": 6404.141365,
+      "overlap_seconds": 0.0,
+      "union_seconds": 6404.141365
+    }
+  ],
+  "windows": [
+    {
+      "thread": "claude",
+      "n": 11,
+      "end_n": 12,
+      "start": "2026-11-29T21:01:51.211960Z",
+      "end": "2026-11-29T21:02:44.458488Z",
+      "seconds": 53.246528
+    },
+    {
+      "thread": "claude",
+      "n": 13,
+      "end_n": 14,
+      "start": "2026-11-29T21:04:12.924968Z",
+      "end": "2026-11-29T21:06:37.840582Z",
+      "seconds": 144.915614
+    },
+    {
+      "thread": "claude",
+      "n": 15,
+      "end_n": 16,
+      "start": "2026-11-29T21:06:37.912984Z",
+      "end": "2026-11-29T21:35:13.052446Z",
+      "seconds": 1715.139462
+    },
+    {
+      "thread": "claude",
+      "n": 17,
+      "end_n": 18,
+      "start": "2026-11-29T21:35:13.112789Z",
+      "end": "2026-11-29T22:43:49.126168Z",
+      "seconds": 4116.013379
+    },
+    {
+      "thread": "claude",
+      "n": 19,
+      "end_n": 21,
+      "start": "2026-11-30T03:20:04.827659Z",
+      "end": "2026-11-30T03:33:01.054901Z",
+      "seconds": 776.227242
+    },
+    {
+      "thread": "claude",
+      "n": 22,
+      "end_n": 23,
+      "start": "2026-11-30T09:41:50.447185Z",
+      "end": "2026-11-30T09:50:04.550282Z",
+      "seconds": 494.103097
+    },
+    {
+      "thread": "claude",
+      "n": 24,
+      "end_n": 25,
+      "start": "2026-11-30T10:47:08.434234Z",
+      "end": "2026-11-30T10:51:54.598016Z",
+      "seconds": 286.163782
+    },
+    {
+      "thread": "claude",
+      "n": 26,
+      "end_n": 32,
+      "start": "2026-11-30T14:32:12.867710Z",
+      "end": "2026-11-30T15:00:27.973399Z",
+      "seconds": 1695.105689
+    },
+    {
+      "thread": "claude",
+      "n": 33,
+      "end_n": 34,
+      "start": "2026-11-30T16:19:48.378661Z",
+      "end": "2026-11-30T16:21:48.548239Z",
+      "seconds": 120.169578
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 2,
+      "end_n": 3,
+      "start": "2026-11-30T16:20:24.361207Z",
+      "end": "2026-11-30T16:21:05.795940Z",
+      "seconds": 41.434733,
+      "reported_seconds": 41
+    },
+    {
+      "thread": "claude",
+      "n": 35,
+      "end_n": 43,
+      "start": "2026-11-30T16:21:48.600484Z",
+      "end": "2026-11-30T17:38:41.466416Z",
+      "seconds": 4612.865932
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 4,
+      "end_n": 6,
+      "start": "2026-11-30T18:46:32.714054Z",
+      "end": "2026-11-30T18:48:21.305097Z",
+      "seconds": 108.591043,
+      "reported_seconds": 108
+    },
+    {
+      "thread": "claude",
+      "n": 44,
+      "end_n": 45,
+      "start": "2026-11-30T18:57:19.434330Z",
+      "end": "2026-11-30T18:58:54.365339Z",
+      "seconds": 94.931009
+    },
+    {
+      "thread": "claude",
+      "n": 46,
+      "end_n": 47,
+      "start": "2026-11-30T19:02:59.138802Z",
+      "end": "2026-11-30T19:16:07.096171Z",
+      "seconds": 787.957369
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 7,
+      "end_n": 10,
+      "start": "2026-11-30T19:19:24.146825Z",
+      "end": "2026-11-30T19:23:47.169474Z",
+      "seconds": 263.022649,
+      "reported_seconds": 263
+    },
+    {
+      "thread": "claude",
+      "n": 48,
+      "end_n": 49,
+      "start": "2026-11-30T19:25:47.794520Z",
+      "end": "2026-11-30T19:30:50.738771Z",
+      "seconds": 302.944251
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 11,
+      "end_n": 14,
+      "start": "2026-11-30T19:33:19.435460Z",
+      "end": "2026-11-30T19:36:43.039381Z",
+      "seconds": 203.603921,
+      "reported_seconds": 203
+    },
+    {
+      "thread": "claude",
+      "n": 50,
+      "end_n": 51,
+      "start": "2026-11-30T19:51:02.104010Z",
+      "end": "2026-11-30T20:18:24.119815Z",
+      "seconds": 1642.015805
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 15,
+      "end_n": 17,
+      "start": "2026-11-30T20:26:02.316239Z",
+      "end": "2026-11-30T20:28:44.824265Z",
+      "seconds": 162.508026,
+      "reported_seconds": 162
+    },
+    {
+      "thread": "claude",
+      "n": 52,
+      "end_n": 54,
+      "start": "2026-11-30T20:30:54.415339Z",
+      "end": "2026-11-30T20:44:27.251853Z",
+      "seconds": 812.836514
+    },
+    {
+      "thread": "claude",
+      "n": 55,
+      "end_n": 56,
+      "start": "2026-11-30T20:50:39.229367Z",
+      "end": "2026-11-30T21:07:03.159203Z",
+      "seconds": 983.929836
+    },
+    {
+      "thread": "claude",
+      "n": 57,
+      "end_n": 58,
+      "start": "2026-11-30T21:08:51.466356Z",
+      "end": "2026-11-30T22:00:05.955616Z",
+      "seconds": 3074.48926
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 18,
+      "end_n": 22,
+      "start": "2026-12-01T07:06:05.608712Z",
+      "end": "2026-12-01T07:19:03.215508Z",
+      "seconds": 777.606796,
+      "reported_seconds": 777
+    },
+    {
+      "thread": "claude",
+      "n": 59,
+      "end_n": 60,
+      "start": "2026-12-01T07:53:05.937989Z",
+      "end": "2026-12-01T08:04:13.135428Z",
+      "seconds": 667.197439
+    },
+    {
+      "thread": "claude",
+      "n": 61,
+      "end_n": 62,
+      "start": "2026-12-01T11:19:27.890195Z",
+      "end": "2026-12-01T11:25:34.213830Z",
+      "seconds": 366.323635
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 23,
+      "end_n": 27,
+      "start": "2026-12-01T12:09:30.845227Z",
+      "end": "2026-12-01T12:16:37.258387Z",
+      "seconds": 426.41316,
+      "reported_seconds": 426
+    },
+    {
+      "thread": "claude",
+      "n": 63,
+      "end_n": 64,
+      "start": "2026-12-01T16:26:57.279413Z",
+      "end": "2026-12-01T16:39:27.825293Z",
+      "seconds": 750.54588
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 28,
+      "end_n": 32,
+      "start": "2026-12-01T16:32:06.381673Z",
+      "end": "2026-12-01T16:44:07.001438Z",
+      "seconds": 720.619765,
+      "reported_seconds": 720
+    },
+    {
+      "thread": "claude",
+      "n": 65,
+      "end_n": 66,
+      "start": "2026-12-01T16:40:50.597044Z",
+      "end": "2026-12-01T17:11:18.134265Z",
+      "seconds": 1827.537221
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 33,
+      "end_n": 34,
+      "start": "2026-12-01T16:46:45.406731Z",
+      "end": "2026-12-01T16:47:58.279195Z",
+      "seconds": 72.872464,
+      "reported_seconds": 72
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 35,
+      "end_n": 39,
+      "start": "2026-12-01T16:47:58.534992Z",
+      "end": "2026-12-01T17:11:57.821072Z",
+      "seconds": 1439.28608,
+      "reported_seconds": 1439
+    },
+    {
+      "thread": "claude",
+      "n": 67,
+      "end_n": 68,
+      "start": "2026-12-01T17:14:54.634617Z",
+      "end": "2026-12-01T17:22:21.246480Z",
+      "seconds": 446.611863
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 42,
+      "end_n": 44,
+      "start": "2026-12-01T17:15:48.101168Z",
+      "end": "2026-12-01T17:21:51.729661Z",
+      "seconds": 363.628493,
+      "reported_seconds": 363
+    },
+    {
+      "thread": "claude",
+      "n": 69,
+      "end_n": 71,
+      "start": "2026-12-01T17:23:26.274509Z",
+      "end": "2026-12-01T17:43:25.267848Z",
+      "seconds": 1198.993339
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 45,
+      "end_n": 49,
+      "start": "2026-12-01T17:24:21.617314Z",
+      "end": "2026-12-01T17:35:32.997209Z",
+      "seconds": 671.379895,
+      "reported_seconds": 671
+    },
+    {
+      "thread": "claude",
+      "n": 72,
+      "end_n": 73,
+      "start": "2026-12-01T18:19:25.346839Z",
+      "end": "2026-12-01T18:58:35.690623Z",
+      "seconds": 2350.343784
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 50,
+      "end_n": 54,
+      "start": "2026-12-01T18:21:00.634786Z",
+      "end": "2026-12-01T18:28:57.614177Z",
+      "seconds": 476.979391,
+      "reported_seconds": 476
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 55,
+      "end_n": 59,
+      "start": "2026-12-01T18:33:05.190104Z",
+      "end": "2026-12-01T18:44:41.652566Z",
+      "seconds": 696.462462,
+      "reported_seconds": 696
+    },
+    {
+      "thread": "claude",
+      "n": 74,
+      "end_n": 75,
+      "start": "2026-12-01T18:58:35.779713Z",
+      "end": "2026-12-01T19:04:52.589815Z",
+      "seconds": 376.810102
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 60,
+      "end_n": 61,
+      "start": "2026-12-01T19:09:06.030157Z",
+      "end": "2026-12-01T19:11:02.725063Z",
+      "seconds": 116.694906,
+      "reported_seconds": 116
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 62,
+      "end_n": 64,
+      "start": "2026-12-01T19:11:03.189294Z",
+      "end": "2026-12-01T19:15:53.605503Z",
+      "seconds": 290.416209,
+      "reported_seconds": 290
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 65,
+      "end_n": 69,
+      "start": "2026-12-01T19:30:25.243870Z",
+      "end": "2026-12-01T19:49:51.642246Z",
+      "seconds": 1166.398376,
+      "reported_seconds": 1166
+    },
+    {
+      "thread": "claude",
+      "n": 76,
+      "end_n": 77,
+      "start": "2026-12-01T19:30:27.216435Z",
+      "end": "2026-12-01T19:35:34.843209Z",
+      "seconds": 307.626774
+    },
+    {
+      "thread": "claude",
+      "n": 78,
+      "end_n": 79,
+      "start": "2026-12-01T19:43:40.632253Z",
+      "end": "2026-12-01T19:59:39.542890Z",
+      "seconds": 958.910637
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 70,
+      "end_n": 72,
+      "start": "2026-12-01T19:57:28.037126Z",
+      "end": "2026-12-01T20:00:45.550155Z",
+      "seconds": 197.513029,
+      "reported_seconds": 197
+    },
+    {
+      "thread": "claude",
+      "n": 80,
+      "end_n": 81,
+      "start": "2026-12-01T20:24:07.368745Z",
+      "end": "2026-12-01T20:29:50.956165Z",
+      "seconds": 343.58742
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 73,
+      "end_n": 77,
+      "start": "2026-12-01T20:24:42.636950Z",
+      "end": "2026-12-01T20:28:12.932533Z",
+      "seconds": 210.295583,
+      "reported_seconds": 210
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 78,
+      "end_n": 82,
+      "start": "2026-12-01T20:35:44.840861Z",
+      "end": "2026-12-01T20:43:10.586168Z",
+      "seconds": 445.745307,
+      "reported_seconds": 445
+    },
+    {
+      "thread": "claude",
+      "n": 82,
+      "end_n": 83,
+      "start": "2026-12-01T20:36:13.101912Z",
+      "end": "2026-12-01T20:46:13.070021Z",
+      "seconds": 599.968109
+    },
+    {
+      "thread": "claude",
+      "n": 84,
+      "end_n": 85,
+      "start": "2026-12-01T20:48:58.070443Z",
+      "end": "2026-12-01T21:38:53.350406Z",
+      "seconds": 2995.279963
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 83,
+      "end_n": 87,
+      "start": "2026-12-01T20:49:16.360967Z",
+      "end": "2026-12-01T21:20:34.638835Z",
+      "seconds": 1878.277868,
+      "reported_seconds": 1878
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 88,
+      "end_n": 89,
+      "start": "2026-12-01T21:44:55.154060Z",
+      "end": "2026-12-01T21:46:36.635994Z",
+      "seconds": 101.481934,
+      "reported_seconds": 101
+    },
+    {
+      "thread": "claude",
+      "n": 86,
+      "end_n": 88,
+      "start": "2026-12-01T21:45:58.221424Z",
+      "end": "2026-12-01T22:26:23.406078Z",
+      "seconds": 2425.184654
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 94,
+      "end_n": 98,
+      "start": "2026-12-01T22:04:43.584772Z",
+      "end": "2026-12-01T22:25:40.140649Z",
+      "seconds": 1256.555877,
+      "reported_seconds": 1256
+    },
+    {
+      "thread": "claude",
+      "n": 89,
+      "end_n": 90,
+      "start": "2026-12-01T22:34:53.863851Z",
+      "end": "2026-12-01T23:52:02.457127Z",
+      "seconds": 4628.593276
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 99,
+      "end_n": 102,
+      "start": "2026-12-02T06:53:11.831147Z",
+      "end": "2026-12-02T07:00:35.831517Z",
+      "seconds": 444.00037,
+      "reported_seconds": 444
+    },
+    {
+      "thread": "claude",
+      "n": 91,
+      "end_n": 92,
+      "start": "2026-12-05T07:29:53.716601Z",
+      "end": "2026-12-05T08:05:11.025989Z",
+      "seconds": 2117.309388
+    },
+    {
+      "thread": "claude",
+      "n": 93,
+      "end_n": 94,
+      "start": "2026-12-05T18:05:55.225627Z",
+      "end": "2026-12-05T19:17:22.057604Z",
+      "seconds": 4286.831977
+    }
+  ],
+  "untimed": [
+    {
+      "thread": "chatgpt-1",
+      "n": 1,
+      "timestamp": "2026-11-29T21:56:18.741571Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "gemini",
+      "n": 1,
+      "timestamp": "2026-11-30T18:48:44.503106Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 3,
+      "timestamp": "2026-11-30T18:55:52.613935Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 5,
+      "timestamp": "2026-11-30T19:00:02.367023Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 7,
+      "timestamp": "2026-11-30T19:18:00.331510Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 9,
+      "timestamp": "2026-11-30T19:31:48.580773Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 11,
+      "timestamp": "2026-11-30T20:25:41.003392Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 13,
+      "timestamp": "2026-12-01T07:07:59.732699Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 15,
+      "timestamp": "2026-12-01T07:50:49.324912Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "gemini",
+      "n": 17,
+      "timestamp": "2026-12-01T16:24:45.847773Z",
+      "reason": "shared_timestamp"
+    },
+    {
+      "thread": "chatgpt-1",
+      "n": 40,
+      "timestamp": "2026-12-01T17:15:03.481000Z",
+      "reason": "missing_end"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 1,
+      "timestamp": "2026-12-01T22:21:04.016801Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 2,
+      "timestamp": "2026-12-01T22:53:04.332289Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 3,
+      "timestamp": "2026-12-01T23:51:18.805876Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 4,
+      "timestamp": "2026-12-02T01:13:30.654973Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 5,
+      "timestamp": "2026-12-02T02:38:57.894548Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 6,
+      "timestamp": "2026-12-02T02:59:57.457475Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 7,
+      "timestamp": "2026-12-02T03:54:10.565053Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 8,
+      "timestamp": "2026-12-02T04:33:06.043061Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 9,
+      "timestamp": "2026-12-02T05:35:47.417432Z",
+      "reason": "scheduled"
+    },
+    {
+      "thread": "chatgpt-2",
+      "n": 12,
+      "timestamp": "2026-12-02T07:03:11.526835Z",
+      "reason": "scheduled"
+    }
+  ]
+}
